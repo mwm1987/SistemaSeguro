@@ -1,0 +1,2 @@
+powershell -ExecutionPolicy Bypass -File "create_scheduled_task.ps1"
+key_dia.bat

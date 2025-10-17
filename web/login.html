@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Sistema VeraCrypt</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 flex items-center justify-center p-6">
+    <div class="max-w-md w-full">
+        <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/20 shadow-2xl">
+            <div class="text-center mb-8">
+                <div class="inline-flex items-center justify-center w-16 h-16 bg-purple-500/20 rounded-full mb-4">
+                    <svg class="w-8 h-8 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                    </svg>
+                </div>
+                <h1 class="text-3xl font-bold text-white mb-2">Sistema VeraCrypt</h1>
+                <p class="text-purple-200">Ingresa tu código de acceso</p>
+            </div>
+
+            <form id="loginForm" class="space-y-6">
+                <div>
+                    <label for="accessCode" class="block text-purple-200 text-sm font-medium mb-2">
+                        Código de Acceso (Keyfile del día)
+                    </label>
+                    <input 
+                        type="password" 
+                        id="accessCode" 
+                        name="accessCode"
+                        class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-purple-300/50 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent transition-all"
+                        placeholder="Ingresa el keyfile de tu email"
+                        required
+                        autocomplete="off"
+                        autofocus
+                    >
+                    <button 
+                        type="button"
+                        id="togglePassword"
+                        class="mt-2 text-purple-300 hover:text-purple-200 text-sm flex items-center gap-2 transition-colors"
+                    >
+                        <svg id="eyeIcon" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                        </svg>
+                        <span id="toggleText">Mostrar código</span>
+                    </button>
+                </div>
+
+                <div id="errorMessage" class="hidden p-4 rounded-lg transition-all duration-300">
+                    <div class="flex items-start gap-2">
+                        <svg class="w-5 h-5 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        <p class="text-sm"></p>
+                    </div>
+                </div>
+
+                <button 
+                    type="submit" 
+                    id="loginButton"
+                    class="w-full py-3 bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white font-semibold rounded-lg transition-all transform hover:scale-[1.02] active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none shadow-lg"
+                >
+                    <span id="buttonText" class="flex items-center justify-center gap-2">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z" />
+                        </svg>
+                        Acceder
+                    </span>
+                    <span id="loadingText" class="hidden flex items-center justify-center gap-2">
+                        <svg class="w-5 h-5 animate-spin" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+                        </svg>
+                        Verificando...
+                    </span>
+                </button>
+            </form>
+
+            <div class="mt-6 p-4 bg-blue-500/10 border border-blue-500/30 rounded-lg">
+                <div class="flex items-start gap-2">
+                    <svg class="w-5 h-5 text-blue-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    <div>
+                        <p class="text-blue-200 text-sm">
+                            <strong>Seguridad:</strong> El código de acceso es el keyfile que recibiste por email. 
+                            Necesitas ingresar el keyfile del día para acceder al panel.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-6 text-center">
+            <p class="text-purple-300 text-sm mb-2">
+                ¿No tienes el código?
+            </p>
+            <div class="space-y-1">
+                <p class="text-purple-200 text-xs">
+                    • Verifica tu email
+                </p>
+                <p class="text-purple-200 text-xs">
+                    • O ejecuta: <code class="bg-white/10 px-2 py-1 rounded text-purple-100">python integrated_daily_rotation.py</code>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const loginForm = document.getElementById('loginForm');
+        const accessCodeInput = document.getElementById('accessCode');
+        const loginButton = document.getElementById('loginButton');
+        const buttonText = document.getElementById('buttonText');
+        const loadingText = document.getElementById('loadingText');
+        const errorMessage = document.getElementById('errorMessage');
+        const togglePassword = document.getElementById('togglePassword');
+        const toggleText = document.getElementById('toggleText');
+        const eyeIcon = document.getElementById('eyeIcon');
+
+        // Toggle mostrar/ocultar password
+        togglePassword.addEventListener('click', () => {
+            const type = accessCodeInput.type === 'password' ? 'text' : 'password';
+            accessCodeInput.type = type;
+            
+            if (type === 'text') {
+                toggleText.textContent = 'Ocultar código';
+                eyeIcon.innerHTML = `
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M9.878 9.878l4.242 4.242M9.88 9.88l-3.29-3.29m7.532 7.532l3.29 3.29M3 3l3.59 3.59m0 0A9.953 9.953 0 0112 5c4.478 0 8.268 2.943 9.543 7a10.025 10.025 0 01-4.132 5.411m0 0L21 21" />
+                `;
+            } else {
+                toggleText.textContent = 'Mostrar código';
+                eyeIcon.innerHTML = `
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                `;
+            }
+        });
+
+        loginForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const accessCode = accessCodeInput.value.trim();
+            
+            if (!accessCode) {
+                showError('Por favor ingresa el código de acceso');
+                return;
+            }
+
+            // Mostrar estado de carga
+            setLoading(true);
+            hideError();
+
+            try {
+                const response = await fetch('/api/login', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        access_code: accessCode
+                    })
+                });
+
+                const data = await response.json();
+
+                if (response.ok && data.success) {
+                    // Guardar token en localStorage
+                    localStorage.setItem('auth_token', data.token);
+                    localStorage.setItem('token_expires', Date.now() + (data.expires_in * 1000));
+                    
+                    // Mostrar éxito brevemente antes de redirigir
+                    showSuccess('Acceso concedido. Redirigiendo...');
+                    
+                    // Redirigir al dashboard
+                    setTimeout(() => {
+                        window.location.href = '/dashboard';
+                    }, 500);
+                } else {
+                    showError(data.error || 'Código de acceso inválido');
+                    setLoading(false);
+                    
+                    // Limpiar campo después de error
+                    setTimeout(() => {
+                        accessCodeInput.value = '';
+                        accessCodeInput.focus();
+                    }, 2000);
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                showError('Error de conexión. Verifica que el servidor esté activo.');
+                setLoading(false);
+            }
+        });
+
+        function setLoading(loading) {
+            loginButton.disabled = loading;
+            buttonText.classList.toggle('hidden', loading);
+            loadingText.classList.toggle('hidden', !loading);
+        }
+
+        function showError(message) {
+            errorMessage.classList.remove('hidden');
+            errorMessage.classList.remove('bg-green-500/10', 'border-green-500/30', 'text-green-200');
+            errorMessage.classList.add('bg-red-500/10', 'border-red-500/30', 'text-red-200');
+            errorMessage.querySelector('p').textContent = message;
+        }
+
+        function showSuccess(message) {
+            errorMessage.classList.remove('hidden');
+            errorMessage.classList.remove('bg-red-500/10', 'border-red-500/30', 'text-red-200');
+            errorMessage.classList.add('bg-green-500/10', 'border-green-500/30', 'text-green-200');
+            errorMessage.querySelector('p').textContent = message;
+        }
+
+        function hideError() {
+            errorMessage.classList.add('hidden');
+        }
+
+        // Limpiar el campo al mostrar la página
+        accessCodeInput.value = '';
+        accessCodeInput.focus();
+
+        // Prevenir que el navegador autocomplete
+        window.addEventListener('load', () => {
+            accessCodeInput.value = '';
+        });
+
+        // Mejorar UX: focus automático
+        setTimeout(() => {
+            accessCodeInput.focus();
+        }, 100);
+    </script>
+</body>
+</html>

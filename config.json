@@ -1,0 +1,40 @@
+{
+  "email": {
+    "smtp_host": "smtp.gmail.com",
+    "smtp_port": 587,
+    "username": "mybcompany.2025@gmail.com",
+    "password": "",
+    "from": "mybcompany.2025@gmail.com",
+    "to": "mmaik1987@gmail.com",
+    "subject": "Keyfile de seguridad diaria - Sistema VeraCrypt"
+  },
+  "schedule": {
+    "hour": 9,
+    "minute": 0,
+    "timezone": "America/Argentina/Buenos_Aires"
+  },
+  "output": {
+    "save_key_file": true,
+    "key_folder": "C:\\SistemaSeguro\\keys",
+    "log_file": "C:\\SistemaSeguro\\logs\\system.log"
+  },
+  "veracrypt": {
+    "executable_path": "C:\\Program Files\\VeraCrypt\\VeraCrypt.exe",
+    "format_exe_path": "C:\\Program Files\\VeraCrypt\\VeraCrypt Format.exe",
+    "container_path": "C:\\SistemaSeguro\\secure_container.hc",
+    "mount_letter": "Y",
+    "use_keyfile": false,
+    "fixed_password": "",
+    "encryption": "AES",
+    "hash": "SHA-512",
+    "filesystem": "NTFS",
+    "size_gb": 5,
+    "size_mb": 5120
+  },
+  "security": {
+    "session_timeout_hours": 1,
+    "max_login_attempts": 5,
+    "login_timeout_minutes": 15,
+    "auto_dismount_hours": 8
+  }
+}

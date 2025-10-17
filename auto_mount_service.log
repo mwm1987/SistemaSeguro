@@ -1,0 +1,473 @@
+2025-10-11 13:12:09,591 - security_manager - ERROR - Error descifrando datos: (3, 'CryptUnprotectData', 'El sistema no puede encontrar la ruta especificada.')
+2025-10-11 13:12:09,591 - security_manager - ERROR - Error descifrando clave 'fixed_password': (3, 'CryptUnprotectData', 'El sistema no puede encontrar la ruta especificada.')
+2025-10-11 13:12:09,593 - security_manager - ERROR - Error descifrando datos: (3, 'CryptUnprotectData', 'El sistema no puede encontrar la ruta especificada.')
+2025-10-11 13:12:09,593 - security_manager - ERROR - Error descifrando clave 'email_password': (3, 'CryptUnprotectData', 'El sistema no puede encontrar la ruta especificada.')
+2025-10-11 13:12:09,595 - AutoMountService - ERROR - No se pudo obtener la contrasena segura
+2025-10-11 13:12:09,595 - AutoMountService - ERROR - No se pudo generar comando de montaje
+2025-10-11 13:12:09,982 - AutoMountService - INFO - Contenedor no esta montado
+2025-10-11 13:15:01,372 - security_manager - ERROR - Error descifrando datos: (3, 'CryptUnprotectData', 'El sistema no puede encontrar la ruta especificada.')
+2025-10-11 13:15:01,384 - security_manager - ERROR - Error descifrando clave 'fixed_password': (3, 'CryptUnprotectData', 'El sistema no puede encontrar la ruta especificada.')
+2025-10-11 13:15:01,385 - security_manager - ERROR - Error descifrando datos: (3, 'CryptUnprotectData', 'El sistema no puede encontrar la ruta especificada.')
+2025-10-11 13:15:01,386 - security_manager - ERROR - Error descifrando clave 'email_password': (3, 'CryptUnprotectData', 'El sistema no puede encontrar la ruta especificada.')
+2025-10-11 13:15:01,386 - AutoMountService - ERROR - No se pudo obtener la contrasena segura
+2025-10-11 13:15:01,386 - AutoMountService - ERROR - No se pudo generar comando de montaje
+2025-10-11 13:15:01,752 - AutoMountService - INFO - Contenedor no esta montado
+2025-10-11 13:22:07,750 - drive_manager - INFO - Unidades disponibles: ['D', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
+2025-10-11 13:22:07,755 - drive_manager - INFO - Unidades disponibles: ['D', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
+2025-10-11 13:22:07,755 - drive_manager - INFO - Unidades disponibles actualizadas: ['D', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
+2025-10-11 13:22:07,755 - drive_manager - INFO - Usando letra preferida disponible: Y
+2025-10-11 13:22:07,756 - AutoMountService - INFO - Usando unidad Y: (preferida: Y)
+2025-10-11 13:22:07,757 - AutoMountService - INFO - Contenedor encontrado: C:\SistemaSeguro\secure_container.hc
+2025-10-11 13:22:07,757 - container_monitor - INFO - Letra de montaje actualizada: Y -> Y
+2025-10-11 13:22:07,758 - AutoMountService - INFO - Montando contenedor automaticamente...
+2025-10-11 13:22:15,572 - AutoMountService - INFO - OK Montaje reportado como exitoso - esperando a que unidad este lista...
+2025-10-11 13:22:18,574 - AutoMountService - INFO - OK Unidad Y: verificada y completamente accesible
+2025-10-11 13:22:18,574 - veracrypt_audit - INFO - {"timestamp": "2025-10-11T13:22:18.574314", "event_type": "AUTO_MOUNT_SUCCESS", "severity": "INFO", "ip_address": null, "user": null, "details": {"method": "auto_service", "drive_letter": "Y"}}
+2025-10-11 13:22:18,575 - veracrypt_system - INFO - AUTO_MOUNT_SUCCESS | {"method": "auto_service", "drive_letter": "Y"}
+2025-10-11 13:22:18,575 - AutoMountService - INFO - OK Contenedor montado automaticamente en Y:
+2025-10-11 13:22:18,575 - AutoMountService - INFO - Iniciando ejecucion automatica de comandos...
+2025-10-11 13:22:18,576 - AutoMountService - INFO - Verificando accesibilidad de unidad Y:...
+2025-10-11 13:22:18,576 - AutoMountService - INFO - OK Unidad Y: accesible en intento 1
+2025-10-11 13:22:18,576 - AutoMountService - INFO -   Contenido: ['$RECYCLE.BIN', 'NotificacionesBD', 'System Volume Information', 'system_detailed_log.txt', 'system_monitor.log']
+2025-10-11 13:22:18,577 - AutoMountService - INFO -   OK Escritura/lectura verificada en Y:
+2025-10-11 13:22:18,578 - AutoMountService - INFO - ============================================================
+2025-10-11 13:22:18,578 - AutoMountService - INFO - EJECUTANDO COMANDO AUTOMATICO EN CONTENEDOR
+2025-10-11 13:22:18,578 - AutoMountService - INFO - ============================================================
+2025-10-11 13:22:18,579 - AutoMountService - INFO - Unidad: Y:
+2025-10-11 13:22:18,579 - AutoMountService - INFO - Directorio: Y:\NotificacionesBD
+2025-10-11 13:22:18,579 - AutoMountService - INFO - Comando: python auto_start_system.py automatic
+2025-10-11 13:22:18,579 - AutoMountService - INFO - ============================================================
+2025-10-11 13:22:45,622 - AutoMountService - INFO - OK COMANDO EJECUTADO EXITOSAMENTE
+2025-10-11 13:22:45,623 - AutoMountService - INFO - Salida del comando:
+2025-10-11 13:22:18,866 - SystemManagerTXT - INFO - ================================================================================
+2025-10-11 13:22:18,867 - SystemManagerTXT - INFO - INICIO DEL SISTEMA DE NOTIFICACIONES
+2025-10-11 13:22:18,867 - SystemManagerTXT - INFO - Fecha: 2025-10-11 13:22:18
+2025-10-11 13:22:18,868 - SystemManagerTXT - INFO - Directorio: Y:\
+2025-10-11 13:22:18,868 - SystemManagerTXT - INFO - Python: 3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]
+2025-10-11 13:22:18,868 - SystemManagerTXT - INFO - ================================================================================
+2025-10-11 13:22:18,868 - SystemManager - INFO - Verificando entorno...
+2025-10-11 13:22:19,164 - SystemManager - INFO - Node.js v22.18.0
+2025-10-11 13:22:19,174 - SystemManager - INFO - Python Python 3.13.6
+2025-10-11 13:22:19,174 - SystemManager - INFO - Entorno verificado correctamente
+INICIANDO MODO AUTOMATICO - VERIFICANDO WHATSAPP ANTES DE CREAR SEÑAL
+======================================================================
+Iniciando WhatsApp Server...
+2025-10-11 13:22:19,175 - SystemManager - INFO - Iniciando WhatsApp Server...
+2025-10-11 13:22:19,178 - SystemManager - INFO -    Comando: node Y:\NotificacionesBD\whatsapp_server.js
+2025-10-11 13:22:19,179 - SystemManager - INFO -    Puerto: 3001
+2025-10-11 13:22:24,179 - SystemManager - INFO - WhatsApp Server iniciado (PID: 6828)
+OK WhatsApp Server
+Iniciando Servidor Web...
+2025-10-11 13:22:26,181 - SystemManager - INFO - Iniciando Servidor Web...
+2025-10-11 13:22:26,216 - SystemManager - INFO -    Comando: node Y:\NotificacionesBD\servidor_web.js
+2025-10-11 13:22:26,216 - SystemManager - INFO -    Puerto: 5002
+2025-10-11 13:22:31,217 - SystemManager - INFO - Servidor Web iniciado (PID: 12468)
+OK Servidor Web
+Iniciando Sincronizador DBF...
+2025-10-11 13:22:33,218 - SystemManager - INFO - Iniciando Sincronizador DBF...
+2025-10-11 13:22:33,218 - SystemManager - INFO -    Comando: python Y:\NotificacionesBD\sincronizar_dbf.py once
+2025-10-11 13:22:33,378 - SystemManager - INFO - Sincronizador DBF ejecutado correctamente
+OK Sincronizador DBF
+Iniciando Notificador de Vencimientos...
+2025-10-11 13:22:35,380 - SystemManager - INFO - Iniciando Notificador de Vencimientos...
+2025-10-11 13:22:35,381 - SystemManager - INFO - DIAGNOSTICO NOTIFICADOR DETALLADO:
+2025-10-11 13:22:35,381 - SystemManager - INFO -    Script: Y:\NotificacionesBD\notificador_vencimientos.py
+2025-10-11 13:22:35,382 - SystemManager - INFO -    Existe: True
+2025-10-11 13:22:35,382 - SystemManager - INFO -    Comando completo: python Y:\NotificacionesBD\notificador_vencimientos.py pruebas
+2025-10-11 13:22:35,382 - SystemManager - INFO -    Directorio trabajo: Y:\NotificacionesBD
+2025-10-11 13:22:35,383 - SystemManager - INFO -    Existe directorio: True
+2025-10-11 13:22:35,383 - SystemManager - INFO -    Python ejecutable: C:\Python313\python.exe
+2025-10-11 13:22:35,383 - SystemManager - INFO -    PYTHONPATH: No configurado
+2025-10-11 13:22:35,384 - SystemManager - INFO -    Verificando archivos esenciales:
+2025-10-11 13:22:35,384 - SystemManager - INFO -       OK data/socios.dbf
+2025-10-11 13:22:35,385 - SystemManager - INFO -       OK data/ctas_ayu.dbf
+2025-10-11 13:22:35,385 - SystemManager - INFO -       OK config.json
+2025-10-11 13:22:35,386 - SystemManager - INFO -       OK configuracion_email.json
+2025-10-11 13:22:35,387 - SystemManager - INFO -       OK .env
+2025-10-11 13:22:35,388 - SystemManager - INFO -    Comando: python Y:\NotificacionesBD\notificador_vencimientos.py pruebas
+2025-10-11 13:22:35,391 - SystemManager - INFO - Ejecutando notificador (timeout: 120s)...
+2025-10-11 13:22:42,794 - SystemManager - INFO - Notificador de Vencimientos ejecutado correctamente
+2025-10-11 13:22:42,794 - SystemManager - INFO - SALIDA NOTIFICADOR:
+2025-10-11 13:22:42,794 - SystemManager - INFO -    OK: 2025-10-11 13:22:38,336 - notificador - INFO - MODO PRUEBAS ACTIVADO - ENVIANDO REPORTE AL ADMINISTRADOR
+2025-10-11 13:22:42,795 - SystemManager - INFO -    OK: 2025-10-11 13:22:38,379 - notificador - INFO - ENVIANDO REPORTE DE PRUEBA AL ADMINISTRADOR...
+2025-10-11 13:22:42,795 - SystemManager - INFO -    OK: 2025-10-11 13:22:38,380 - notificador - INFO - Enviando WhatsApp a 5492974176615...
+2025-10-11 13:22:42,795 - SystemManager - INFO -    OK: 2025-10-11 13:22:38,670 - notificador - INFO - WhatsApp enviado correctamente.
+2025-10-11 13:22:42,796 - SystemManager - INFO -    OK: 2025-10-11 13:22:38,671 - notificador - INFO - Enviando Email a mmaik1987@gmail.com...
+2025-10-11 13:22:42,796 - SystemManager - INFO -    OK: 2025-10-11 13:22:42,680 - notificador - INFO - Email enviado a mmaik1987@gmail.com - REPORTE DE PRUEBA
+2025-10-11 13:22:42,796 - SystemManager - INFO -    OK: 2025-10-11 13:22:42,682 - notificador - INFO - RESUMEN DE ENVOS:
+2025-10-11 13:22:42,796 - SystemManager - INFO -    OK: 2025-10-11 13:22:42,682 - notificador - INFO -   WhatsApp exitosos: 1
+2025-10-11 13:22:42,797 - SystemManager - INFO -    OK: 2025-10-11 13:22:42,682 - notificador - INFO -   Emails exitosos: 1
+2025-10-11 13:22:42,797 - SystemManager - INFO -    OK: 2025-10-11 13:22:42,683 - notificador - INFO -     Sistema funcionando correctamente
+OK Notificador de Vencimientos
+
+Verificando conexión de WhatsApp...
+2025-10-11 13:22:45,558 - SystemManager - INFO - WhatsApp verificado y conectado correctamente
+OK WhatsApp conectado correctamente
+
+CREANDO SEÑAL DE TERMINACION...
+2025-10-11 13:22:45,559 - SystemManager - INFO - SENAL DE TERMINACION CREADA en Y:\system_completion.signal -  Notificando a auto_mount_service
+
+OK MODO AUTOMATICO COMPLETADO: 4/4 servicios
+Señal de terminacion creada - el contenedor se desmontara automaticamente
+2025-10-11 13:22:45,623 - veracrypt_audit - INFO - {"timestamp": "2025-10-11T13:22:45.623564", "event_type": "CONTAINER_COMMAND_EXECUTED", "severity": "INFO", "ip_address": null, "user": null, "details": {"command": "python auto_start_system.py automatic", "drive_letter": "Y", "success": true}}
+2025-10-11 13:22:45,623 - veracrypt_system - INFO - CONTAINER_COMMAND_EXECUTED | {"command": "python auto_start_system.py automatic", "drive_letter": "Y", "success": true}
+2025-10-11 13:22:45,624 - AutoMountService - INFO - SEÑAL DE TERMINACION DETECTADA INMEDIATAMENTE DESPUES DEL COMANDO
+2025-10-11 13:22:45,624 - AutoMountService - INFO - Informacion de terminacion: Sistema completo terminado - 2025-10-11 13:22:45
+Todos los procesos finalizados correctamente
+2025-10-11 13:22:45,625 - AutoMountService - INFO - Archivo de señal limpiado
+2025-10-11 13:22:45,625 - AutoMountService - INFO - Ejecutando stop automatico...
+2025-10-11 13:22:45,625 - AutoMountService - INFO - Ejecutando stop automatico del sistema...
+2025-10-11 13:22:46,462 - AutoMountService - INFO - OK Stop automatico ejecutado correctamente
+2025-10-11 13:22:46,462 - AutoMountService - INFO - Salida stop: 2025-10-11 13:22:46,119 - SystemManagerTXT - INFO - ================================================================================
+2025-10-11 13:22:46,120 - SystemManagerTXT - INFO - INICIO DEL SISTEMA DE NOTIFICACIONES
+2025-10-11 13:22:46,120 - SystemManagerTXT - INFO - Fecha: 2025-10-11 13:22:46
+2025-10-11 13:22:46,120 - SystemManagerTXT - INFO - Directorio: Y:\
+2025-10-11 13:22:46,121 - SystemManagerTXT - INFO - Python: 3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]
+2025-10-11 13:22:46,121 - SystemManagerTXT - INFO - ================================================================================
+Deteniendo sistema...
+2025-10-11 13:22:46,121 - SystemManager - INFO - ======================================================================
+2025-10-11 13:22:46,121 - SystemManager - INFO - DETENIENDO SISTEMA - MODO COMPLETO
+2025-10-11 13:22:46,122 - SystemManager - INFO - ======================================================================
+2025-10-11 13:22:46,123 - SystemManager - INFO - Limpieza agresiva de procesos residuales...
+2025-10-11 13:22:46,436 - SystemManager - INFO - Limpieza agresiva completada
+2025-10-11 13:22:46,437 - SystemManager - INFO - Sistema detenido correctamente
+2025-10-11 13:22:46,438 - SystemManager - INFO - Limpiado: system_status.json
+Sistema detenido correctamente
+2025-10-11 13:22:46,462 - AutoMountService - INFO - Desmontando contenedor automaticamente...
+2025-10-11 13:22:46,463 - AutoMountService - INFO - Deteniendo servicios antes del desmontaje...
+2025-10-11 13:22:46,463 - AutoMountService - INFO - Deteniendo servicios del contenedor...
+2025-10-11 13:22:46,855 - AutoMountService - INFO - OK Servicios del contenedor detenidos correctamente
+2025-10-11 13:22:46,855 - AutoMountService - INFO - Salida: 2025-10-11 13:22:46,630 - SystemManagerTXT - INFO - ================================================================================
+2025-10-11 13:22:46,630 - SystemManagerTXT - INFO - INICIO DEL SISTEMA DE NOTIFICACIONES
+2025-10-11 13:22:46,630 - SystemManagerTXT - INFO - Fecha: 2025-10-11 13:22:46
+2025-10-11 13:22:46,630 - SystemManagerTXT - INFO - Directorio: Y:\
+2025-10-11 13:22:46,630 - SystemManagerTXT - INFO - Python: 3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]
+2025-10-11 13:22:46,630 - SystemManagerTXT - INFO - ================================================================================
+Deteniendo sistema...
+2025-10-11 13:22:46,631 - SystemManager - INFO - ======================================================================
+2025-10-11 13:22:46,631 - SystemManager - INFO - DETENIENDO SISTEMA - MODO COMPLETO
+2025-10-11 13:22:46,631 - SystemManager - INFO - ======================================================================
+2025-10-11 13:22:46,631 - SystemManager - INFO - Limpieza agresiva de procesos residuales...
+2025-10-11 13:22:46,835 - SystemManager - INFO - Limpieza agresiva completada
+2025-10-11 13:22:46,836 - SystemManager - INFO - Sistema detenido correctamente
+2025-10-11 13:22:46,836 - SystemManager - INFO - Limpiado: system_status.json
+Sistema detenido correctamente
+2025-10-11 13:22:46,855 - AutoMountService - INFO - Procediendo con desmontaje...
+2025-10-11 13:22:49,855 - AutoMountService - INFO - Desmontando contenedor desde Y:...
+2025-10-11 13:22:50,160 - veracrypt_audit - INFO - {"timestamp": "2025-10-11T13:22:50.160199", "event_type": "AUTO_DISMOUNT_SUCCESS", "severity": "INFO", "ip_address": null, "user": null, "details": {"method": "auto_service", "drive_letter": "Y"}}
+2025-10-11 13:22:50,160 - veracrypt_system - INFO - AUTO_DISMOUNT_SUCCESS | {"method": "auto_service", "drive_letter": "Y"}
+2025-10-11 13:22:50,160 - AutoMountService - INFO - OK Contenedor desmontado
+2025-10-11 13:22:50,160 - AutoMountService - INFO - OK Proceso completo - contenedor desmontado
+2025-10-11 13:22:50,160 - veracrypt_audit - INFO - {"timestamp": "2025-10-11T13:22:50.160888", "event_type": "AUTO_DISMOUNT_AFTER_COMPLETION", "severity": "INFO", "ip_address": null, "user": null, "details": {"drive_letter": "Y", "reason": "processes_completed"}}
+2025-10-11 13:22:50,161 - veracrypt_system - INFO - AUTO_DISMOUNT_AFTER_COMPLETION | {"drive_letter": "Y", "reason": "processes_completed"}
+2025-10-11 13:22:50,161 - AutoMountService - INFO - OK Todos los comandos automaticos ejecutados exitosamente
+2025-10-11 13:22:52,479 - drive_manager - INFO - Unidades disponibles: ['D', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
+2025-10-11 13:22:52,482 - drive_manager - INFO - Unidades disponibles: ['D', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
+2025-10-11 13:22:52,483 - drive_manager - INFO - Unidades disponibles actualizadas: ['D', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
+2025-10-11 13:22:52,736 - AutoMountService - INFO - Contenedor no esta montado
+2025-10-11 14:14:06,784 - drive_manager - INFO - Unidades disponibles: ['D', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
+2025-10-11 14:14:06,787 - drive_manager - INFO - Unidades disponibles: ['D', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
+2025-10-11 14:14:06,788 - drive_manager - INFO - Unidades disponibles actualizadas: ['D', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
+2025-10-11 14:14:06,788 - drive_manager - INFO - Usando letra preferida disponible: Y
+2025-10-11 14:14:06,788 - AutoMountService - INFO - Usando unidad Y: (preferida: Y)
+2025-10-11 14:14:06,789 - AutoMountService - INFO - Contenedor encontrado: C:\SistemaSeguro\secure_container.hc
+2025-10-11 14:14:06,789 - container_monitor - INFO - Letra de montaje actualizada: Y -> Y
+2025-10-11 14:14:06,789 - AutoMountService - INFO - Montando contenedor automaticamente...
+2025-10-11 14:14:12,480 - AutoMountService - INFO - OK Montaje reportado como exitoso - esperando a que unidad este lista...
+2025-10-11 14:14:15,482 - AutoMountService - INFO - OK Unidad Y: verificada y completamente accesible
+2025-10-11 14:14:15,482 - veracrypt_audit - INFO - {"timestamp": "2025-10-11T14:14:15.482410", "event_type": "AUTO_MOUNT_SUCCESS", "severity": "INFO", "ip_address": null, "user": null, "details": {"method": "auto_service", "drive_letter": "Y"}}
+2025-10-11 14:14:15,483 - veracrypt_system - INFO - AUTO_MOUNT_SUCCESS | {"method": "auto_service", "drive_letter": "Y"}
+2025-10-11 14:14:15,483 - AutoMountService - INFO - OK Contenedor montado automaticamente en Y:
+2025-10-11 14:14:15,483 - AutoMountService - INFO - Iniciando ejecucion automatica de comandos...
+2025-10-11 14:14:15,483 - AutoMountService - INFO - Verificando accesibilidad de unidad Y:...
+2025-10-11 14:14:15,483 - AutoMountService - INFO - OK Unidad Y: accesible en intento 1
+2025-10-11 14:14:15,484 - AutoMountService - INFO -   Contenido: ['$RECYCLE.BIN', 'NotificacionesBD', 'System Volume Information', 'system_detailed_log.txt', 'system_monitor.log']
+2025-10-11 14:14:15,484 - AutoMountService - INFO -   OK Escritura/lectura verificada en Y:
+2025-10-11 14:14:15,485 - AutoMountService - INFO - ============================================================
+2025-10-11 14:14:15,485 - AutoMountService - INFO - EJECUTANDO COMANDO AUTOMATICO EN CONTENEDOR
+2025-10-11 14:14:15,485 - AutoMountService - INFO - ============================================================
+2025-10-11 14:14:15,485 - AutoMountService - INFO - Unidad: Y:
+2025-10-11 14:14:15,485 - AutoMountService - INFO - Directorio: Y:\NotificacionesBD
+2025-10-11 14:14:15,485 - AutoMountService - INFO - Comando: python auto_start_system.py automatic
+2025-10-11 14:14:15,486 - AutoMountService - INFO - ============================================================
+2025-10-11 14:14:42,085 - AutoMountService - INFO - OK COMANDO EJECUTADO EXITOSAMENTE
+2025-10-11 14:14:42,086 - AutoMountService - INFO - Salida del comando:
+2025-10-11 14:14:15,734 - SystemManagerTXT - INFO - ================================================================================
+2025-10-11 14:14:15,735 - SystemManagerTXT - INFO - INICIO DEL SISTEMA DE NOTIFICACIONES
+2025-10-11 14:14:15,735 - SystemManagerTXT - INFO - Fecha: 2025-10-11 14:14:15
+2025-10-11 14:14:15,735 - SystemManagerTXT - INFO - Directorio: Y:\
+2025-10-11 14:14:15,735 - SystemManagerTXT - INFO - Python: 3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]
+2025-10-11 14:14:15,736 - SystemManagerTXT - INFO - ================================================================================
+2025-10-11 14:14:15,736 - SystemManager - INFO - Verificando entorno...
+2025-10-11 14:14:15,825 - SystemManager - INFO - Node.js v22.18.0
+2025-10-11 14:14:15,834 - SystemManager - INFO - Python Python 3.13.6
+2025-10-11 14:14:15,834 - SystemManager - INFO - Entorno verificado correctamente
+INICIANDO MODO AUTOMATICO - VERIFICANDO WHATSAPP ANTES DE CREAR SEÑAL
+======================================================================
+Iniciando WhatsApp Server...
+2025-10-11 14:14:15,835 - SystemManager - INFO - Iniciando WhatsApp Server...
+2025-10-11 14:14:15,838 - SystemManager - INFO -    Comando: node Y:\NotificacionesBD\whatsapp_server.js
+2025-10-11 14:14:15,838 - SystemManager - INFO -    Puerto: 3001
+2025-10-11 14:14:20,839 - SystemManager - INFO - WhatsApp Server iniciado (PID: 9924)
+OK WhatsApp Server
+Iniciando Servidor Web...
+2025-10-11 14:14:22,868 - SystemManager - INFO - Iniciando Servidor Web...
+2025-10-11 14:14:22,877 - SystemManager - INFO -    Comando: node Y:\NotificacionesBD\servidor_web.js
+2025-10-11 14:14:22,878 - SystemManager - INFO -    Puerto: 5002
+2025-10-11 14:14:27,879 - SystemManager - INFO - Servidor Web iniciado (PID: 12276)
+OK Servidor Web
+Iniciando Sincronizador DBF...
+2025-10-11 14:14:29,880 - SystemManager - INFO - Iniciando Sincronizador DBF...
+2025-10-11 14:14:29,881 - SystemManager - INFO -    Comando: python Y:\NotificacionesBD\sincronizar_dbf.py once
+2025-10-11 14:14:30,047 - SystemManager - INFO - Sincronizador DBF ejecutado correctamente
+OK Sincronizador DBF
+Iniciando Notificador de Vencimientos...
+2025-10-11 14:14:32,049 - SystemManager - INFO - Iniciando Notificador de Vencimientos...
+2025-10-11 14:14:32,050 - SystemManager - INFO - DIAGNOSTICO NOTIFICADOR DETALLADO:
+2025-10-11 14:14:32,050 - SystemManager - INFO -    Script: Y:\NotificacionesBD\notificador_vencimientos.py
+2025-10-11 14:14:32,051 - SystemManager - INFO -    Existe: True
+2025-10-11 14:14:32,051 - SystemManager - INFO -    Comando completo: python Y:\NotificacionesBD\notificador_vencimientos.py pruebas
+2025-10-11 14:14:32,052 - SystemManager - INFO -    Directorio trabajo: Y:\NotificacionesBD
+2025-10-11 14:14:32,052 - SystemManager - INFO -    Existe directorio: True
+2025-10-11 14:14:32,052 - SystemManager - INFO -    Python ejecutable: C:\Python313\python.exe
+2025-10-11 14:14:32,053 - SystemManager - INFO -    PYTHONPATH: No configurado
+2025-10-11 14:14:32,053 - SystemManager - INFO -    Verificando archivos esenciales:
+2025-10-11 14:14:32,053 - SystemManager - INFO -       OK data/socios.dbf
+2025-10-11 14:14:32,054 - SystemManager - INFO -       OK data/ctas_ayu.dbf
+2025-10-11 14:14:32,054 - SystemManager - INFO -       OK config.json
+2025-10-11 14:14:32,054 - SystemManager - INFO -       OK configuracion_email.json
+2025-10-11 14:14:32,055 - SystemManager - INFO -       OK .env
+2025-10-11 14:14:32,055 - SystemManager - INFO -    Comando: python Y:\NotificacionesBD\notificador_vencimientos.py pruebas
+2025-10-11 14:14:32,058 - SystemManager - INFO - Ejecutando notificador (timeout: 120s)...
+2025-10-11 14:14:39,475 - SystemManager - INFO - Notificador de Vencimientos ejecutado correctamente
+2025-10-11 14:14:39,475 - SystemManager - INFO - SALIDA NOTIFICADOR:
+2025-10-11 14:14:39,476 - SystemManager - INFO -    OK: 2025-10-11 14:14:34,932 - notificador - INFO - MODO PRUEBAS ACTIVADO - ENVIANDO REPORTE AL ADMINISTRADOR
+2025-10-11 14:14:39,476 - SystemManager - INFO -    OK: 2025-10-11 14:14:34,970 - notificador - INFO - ENVIANDO REPORTE DE PRUEBA AL ADMINISTRADOR...
+2025-10-11 14:14:39,476 - SystemManager - INFO -    OK: 2025-10-11 14:14:34,971 - notificador - INFO - Enviando WhatsApp a 5492974176615...
+2025-10-11 14:14:39,477 - SystemManager - INFO -    OK: 2025-10-11 14:14:35,379 - notificador - INFO - WhatsApp enviado correctamente.
+2025-10-11 14:14:39,477 - SystemManager - INFO -    OK: 2025-10-11 14:14:35,379 - notificador - INFO - Enviando Email a mmaik1987@gmail.com...
+2025-10-11 14:14:39,478 - SystemManager - INFO -    OK: 2025-10-11 14:14:39,342 - notificador - INFO - Email enviado a mmaik1987@gmail.com - REPORTE DE PRUEBA
+2025-10-11 14:14:39,478 - SystemManager - INFO -    OK: 2025-10-11 14:14:39,344 - notificador - INFO - RESUMEN DE ENVOS:
+2025-10-11 14:14:39,478 - SystemManager - INFO -    OK: 2025-10-11 14:14:39,344 - notificador - INFO -   WhatsApp exitosos: 1
+2025-10-11 14:14:39,479 - SystemManager - INFO -    OK: 2025-10-11 14:14:39,344 - notificador - INFO -   Emails exitosos: 1
+2025-10-11 14:14:39,479 - SystemManager - INFO -    OK: 2025-10-11 14:14:39,345 - notificador - INFO -     Sistema funcionando correctamente
+OK Notificador de Vencimientos
+
+Verificando conexión de WhatsApp...
+2025-10-11 14:14:42,040 - SystemManager - INFO - WhatsApp verificado y conectado correctamente
+OK WhatsApp conectado correctamente
+
+CREANDO SEÑAL DE TERMINACION...
+2025-10-11 14:14:42,041 - SystemManager - INFO - SENAL DE TERMINACION CREADA en Y:\system_completion.signal -  Notificando a auto_mount_service
+
+OK MODO AUTOMATICO COMPLETADO: 4/4 servicios
+Señal de terminacion creada - el contenedor se desmontara automaticamente
+2025-10-11 14:14:42,086 - veracrypt_audit - INFO - {"timestamp": "2025-10-11T14:14:42.086349", "event_type": "CONTAINER_COMMAND_EXECUTED", "severity": "INFO", "ip_address": null, "user": null, "details": {"command": "python auto_start_system.py automatic", "drive_letter": "Y", "success": true}}
+2025-10-11 14:14:42,086 - veracrypt_system - INFO - CONTAINER_COMMAND_EXECUTED | {"command": "python auto_start_system.py automatic", "drive_letter": "Y", "success": true}
+2025-10-11 14:14:42,087 - AutoMountService - INFO - SEÑAL DE TERMINACION DETECTADA INMEDIATAMENTE DESPUES DEL COMANDO
+2025-10-11 14:14:42,087 - AutoMountService - INFO - Informacion de terminacion: Sistema completo terminado - 2025-10-11 14:14:42
+Todos los procesos finalizados correctamente
+2025-10-11 14:14:42,087 - AutoMountService - INFO - Archivo de señal limpiado
+2025-10-11 14:14:42,087 - AutoMountService - INFO - Ejecutando stop automatico...
+2025-10-11 14:14:42,087 - AutoMountService - INFO - Ejecutando stop automatico del sistema...
+2025-10-11 14:14:42,469 - AutoMountService - INFO - OK Stop automatico ejecutado correctamente
+2025-10-11 14:14:42,469 - AutoMountService - INFO - Salida stop: 2025-10-11 14:14:42,234 - SystemManagerTXT - INFO - ================================================================================
+2025-10-11 14:14:42,235 - SystemManagerTXT - INFO - INICIO DEL SISTEMA DE NOTIFICACIONES
+2025-10-11 14:14:42,235 - SystemManagerTXT - INFO - Fecha: 2025-10-11 14:14:42
+2025-10-11 14:14:42,235 - SystemManagerTXT - INFO - Directorio: Y:\
+2025-10-11 14:14:42,235 - SystemManagerTXT - INFO - Python: 3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]
+2025-10-11 14:14:42,235 - SystemManagerTXT - INFO - ================================================================================
+Deteniendo sistema...
+2025-10-11 14:14:42,235 - SystemManager - INFO - ======================================================================
+2025-10-11 14:14:42,236 - SystemManager - INFO - DETENIENDO SISTEMA - MODO COMPLETO
+2025-10-11 14:14:42,236 - SystemManager - INFO - ======================================================================
+2025-10-11 14:14:42,236 - SystemManager - INFO - Limpieza agresiva de procesos residuales...
+2025-10-11 14:14:42,450 - SystemManager - INFO - Limpieza agresiva completada
+2025-10-11 14:14:42,451 - SystemManager - INFO - Sistema detenido correctamente
+2025-10-11 14:14:42,452 - SystemManager - INFO - Limpiado: system_status.json
+Sistema detenido correctamente
+2025-10-11 14:14:42,470 - AutoMountService - INFO - Desmontando contenedor automaticamente...
+2025-10-11 14:14:42,470 - AutoMountService - INFO - Deteniendo servicios antes del desmontaje...
+2025-10-11 14:14:42,470 - AutoMountService - INFO - Deteniendo servicios del contenedor...
+2025-10-11 14:14:42,812 - AutoMountService - INFO - OK Servicios del contenedor detenidos correctamente
+2025-10-11 14:14:42,812 - AutoMountService - INFO - Salida: 2025-10-11 14:14:42,610 - SystemManagerTXT - INFO - ================================================================================
+2025-10-11 14:14:42,610 - SystemManagerTXT - INFO - INICIO DEL SISTEMA DE NOTIFICACIONES
+2025-10-11 14:14:42,610 - SystemManagerTXT - INFO - Fecha: 2025-10-11 14:14:42
+2025-10-11 14:14:42,610 - SystemManagerTXT - INFO - Directorio: Y:\
+2025-10-11 14:14:42,611 - SystemManagerTXT - INFO - Python: 3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]
+2025-10-11 14:14:42,611 - SystemManagerTXT - INFO - ================================================================================
+Deteniendo sistema...
+2025-10-11 14:14:42,611 - SystemManager - INFO - ======================================================================
+2025-10-11 14:14:42,611 - SystemManager - INFO - DETENIENDO SISTEMA - MODO COMPLETO
+2025-10-11 14:14:42,611 - SystemManager - INFO - ======================================================================
+2025-10-11 14:14:42,612 - SystemManager - INFO - Limpieza agresiva de procesos residuales...
+2025-10-11 14:14:42,795 - SystemManager - INFO - Limpieza agresiva completada
+2025-10-11 14:14:42,796 - SystemManager - INFO - Sistema detenido correctamente
+2025-10-11 14:14:42,796 - SystemManager - INFO - Limpiado: system_status.json
+Sistema detenido correctamente
+2025-10-11 14:14:42,812 - AutoMountService - INFO - Procediendo con desmontaje...
+2025-10-11 14:14:45,813 - AutoMountService - INFO - Desmontando contenedor desde Y:...
+2025-10-11 14:14:46,012 - veracrypt_audit - INFO - {"timestamp": "2025-10-11T14:14:46.012448", "event_type": "AUTO_DISMOUNT_SUCCESS", "severity": "INFO", "ip_address": null, "user": null, "details": {"method": "auto_service", "drive_letter": "Y"}}
+2025-10-11 14:14:46,012 - veracrypt_system - INFO - AUTO_DISMOUNT_SUCCESS | {"method": "auto_service", "drive_letter": "Y"}
+2025-10-11 14:14:46,012 - AutoMountService - INFO - OK Contenedor desmontado
+2025-10-11 14:14:46,013 - AutoMountService - INFO - OK Proceso completo - contenedor desmontado
+2025-10-11 14:14:46,013 - veracrypt_audit - INFO - {"timestamp": "2025-10-11T14:14:46.013129", "event_type": "AUTO_DISMOUNT_AFTER_COMPLETION", "severity": "INFO", "ip_address": null, "user": null, "details": {"drive_letter": "Y", "reason": "processes_completed"}}
+2025-10-11 14:14:46,013 - veracrypt_system - INFO - AUTO_DISMOUNT_AFTER_COMPLETION | {"drive_letter": "Y", "reason": "processes_completed"}
+2025-10-11 14:14:46,013 - AutoMountService - INFO - OK Todos los comandos automaticos ejecutados exitosamente
+2025-10-11 14:14:48,240 - drive_manager - INFO - Unidades disponibles: ['D', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
+2025-10-11 14:14:48,243 - drive_manager - INFO - Unidades disponibles: ['D', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
+2025-10-11 14:14:48,244 - drive_manager - INFO - Unidades disponibles actualizadas: ['D', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
+2025-10-11 14:14:48,406 - AutoMountService - INFO - Contenedor no esta montado
+2025-10-11 14:39:27,810 - drive_manager - INFO - Unidades disponibles: ['D', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
+2025-10-11 14:39:27,816 - drive_manager - INFO - Unidades disponibles: ['D', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
+2025-10-11 14:39:27,817 - drive_manager - INFO - Unidades disponibles actualizadas: ['D', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
+2025-10-11 14:39:27,817 - drive_manager - INFO - Usando letra preferida disponible: Y
+2025-10-11 14:39:27,817 - AutoMountService - INFO - Usando unidad Y: (preferida: Y)
+2025-10-11 14:39:27,818 - AutoMountService - INFO - Contenedor encontrado: C:\SistemaSeguro\secure_container.hc
+2025-10-11 14:39:27,818 - container_monitor - INFO - Letra de montaje actualizada: Y -> Y
+2025-10-11 14:39:27,818 - AutoMountService - INFO - Montando contenedor automaticamente...
+2025-10-11 14:39:38,354 - AutoMountService - INFO - OK Montaje reportado como exitoso - esperando a que unidad este lista...
+2025-10-11 14:39:41,357 - AutoMountService - INFO - OK Unidad Y: verificada y completamente accesible
+2025-10-11 14:39:41,357 - veracrypt_audit - INFO - {"timestamp": "2025-10-11T14:39:41.357604", "event_type": "AUTO_MOUNT_SUCCESS", "severity": "INFO", "ip_address": null, "user": null, "details": {"method": "auto_service", "drive_letter": "Y"}}
+2025-10-11 14:39:41,381 - veracrypt_system - INFO - AUTO_MOUNT_SUCCESS | {"method": "auto_service", "drive_letter": "Y"}
+2025-10-11 14:39:41,381 - AutoMountService - INFO - OK Contenedor montado automaticamente en Y:
+2025-10-11 14:39:41,382 - AutoMountService - INFO - Iniciando ejecucion automatica de comandos...
+2025-10-11 14:39:41,382 - AutoMountService - INFO - Verificando accesibilidad de unidad Y:...
+2025-10-11 14:39:41,382 - AutoMountService - INFO - OK Unidad Y: accesible en intento 1
+2025-10-11 14:39:41,382 - AutoMountService - INFO -   Contenido: ['$RECYCLE.BIN', 'NotificacionesBD', 'System Volume Information', 'system_detailed_log.txt', 'system_monitor.log']
+2025-10-11 14:39:41,383 - AutoMountService - INFO -   OK Escritura/lectura verificada en Y:
+2025-10-11 14:39:41,384 - AutoMountService - INFO - ============================================================
+2025-10-11 14:39:41,384 - AutoMountService - INFO - EJECUTANDO COMANDO AUTOMATICO EN CONTENEDOR
+2025-10-11 14:39:41,384 - AutoMountService - INFO - ============================================================
+2025-10-11 14:39:41,385 - AutoMountService - INFO - Unidad: Y:
+2025-10-11 14:39:41,385 - AutoMountService - INFO - Directorio: Y:\NotificacionesBD
+2025-10-11 14:39:41,385 - AutoMountService - INFO - Comando: python auto_start_system.py automatic
+2025-10-11 14:39:41,385 - AutoMountService - INFO - ============================================================
+2025-10-11 14:40:07,506 - AutoMountService - INFO - OK COMANDO EJECUTADO EXITOSAMENTE
+2025-10-11 14:40:07,506 - AutoMountService - INFO - Salida del comando:
+2025-10-11 14:39:41,827 - SystemManagerTXT - INFO - ================================================================================
+2025-10-11 14:39:41,828 - SystemManagerTXT - INFO - INICIO DEL SISTEMA DE NOTIFICACIONES
+2025-10-11 14:39:41,828 - SystemManagerTXT - INFO - Fecha: 2025-10-11 14:39:41
+2025-10-11 14:39:41,829 - SystemManagerTXT - INFO - Directorio: Y:\
+2025-10-11 14:39:41,829 - SystemManagerTXT - INFO - Python: 3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]
+2025-10-11 14:39:41,829 - SystemManagerTXT - INFO - ================================================================================
+2025-10-11 14:39:41,829 - SystemManager - INFO - Verificando entorno...
+2025-10-11 14:39:42,068 - SystemManager - INFO - Node.js v22.18.0
+2025-10-11 14:39:42,083 - SystemManager - INFO - Python Python 3.13.6
+2025-10-11 14:39:42,083 - SystemManager - INFO - Entorno verificado correctamente
+INICIANDO MODO AUTOMATICO - VERIFICANDO WHATSAPP ANTES DE CREAR SEÑAL
+======================================================================
+Iniciando WhatsApp Server...
+2025-10-11 14:39:42,084 - SystemManager - INFO - Iniciando WhatsApp Server...
+2025-10-11 14:39:42,089 - SystemManager - INFO -    Comando: node Y:\NotificacionesBD\whatsapp_server.js
+2025-10-11 14:39:42,090 - SystemManager - INFO -    Puerto: 3001
+2025-10-11 14:39:47,091 - SystemManager - INFO - WhatsApp Server iniciado (PID: 14064)
+OK WhatsApp Server
+Iniciando Servidor Web...
+2025-10-11 14:39:49,092 - SystemManager - INFO - Iniciando Servidor Web...
+2025-10-11 14:39:49,096 - SystemManager - INFO -    Comando: node Y:\NotificacionesBD\servidor_web.js
+2025-10-11 14:39:49,097 - SystemManager - INFO -    Puerto: 5002
+2025-10-11 14:39:54,097 - SystemManager - INFO - Servidor Web iniciado (PID: 1744)
+OK Servidor Web
+Iniciando Sincronizador DBF...
+2025-10-11 14:39:56,099 - SystemManager - INFO - Iniciando Sincronizador DBF...
+2025-10-11 14:39:56,099 - SystemManager - INFO -    Comando: python Y:\NotificacionesBD\sincronizar_dbf.py once
+2025-10-11 14:39:56,325 - SystemManager - INFO - Sincronizador DBF ejecutado correctamente
+OK Sincronizador DBF
+Iniciando Notificador de Vencimientos...
+2025-10-11 14:39:58,337 - SystemManager - INFO - Iniciando Notificador de Vencimientos...
+2025-10-11 14:39:58,338 - SystemManager - INFO - DIAGNOSTICO NOTIFICADOR DETALLADO:
+2025-10-11 14:39:58,339 - SystemManager - INFO -    Script: Y:\NotificacionesBD\notificador_vencimientos.py
+2025-10-11 14:39:58,339 - SystemManager - INFO -    Existe: True
+2025-10-11 14:39:58,340 - SystemManager - INFO -    Comando completo: python Y:\NotificacionesBD\notificador_vencimientos.py pruebas
+2025-10-11 14:39:58,340 - SystemManager - INFO -    Directorio trabajo: Y:\NotificacionesBD
+2025-10-11 14:39:58,341 - SystemManager - INFO -    Existe directorio: True
+2025-10-11 14:39:58,342 - SystemManager - INFO -    Python ejecutable: C:\Python313\python.exe
+2025-10-11 14:39:58,342 - SystemManager - INFO -    PYTHONPATH: No configurado
+2025-10-11 14:39:58,343 - SystemManager - INFO -    Verificando archivos esenciales:
+2025-10-11 14:39:58,343 - SystemManager - INFO -       OK data/socios.dbf
+2025-10-11 14:39:58,344 - SystemManager - INFO -       OK data/ctas_ayu.dbf
+2025-10-11 14:39:58,344 - SystemManager - INFO -       OK config.json
+2025-10-11 14:39:58,345 - SystemManager - INFO -       OK configuracion_email.json
+2025-10-11 14:39:58,346 - SystemManager - INFO -       OK .env
+2025-10-11 14:39:58,347 - SystemManager - INFO -    Comando: python Y:\NotificacionesBD\notificador_vencimientos.py pruebas
+2025-10-11 14:39:58,353 - SystemManager - INFO - Ejecutando notificador (timeout: 120s)...
+2025-10-11 14:40:04,761 - SystemManager - INFO - Notificador de Vencimientos ejecutado correctamente
+2025-10-11 14:40:04,762 - SystemManager - INFO - SALIDA NOTIFICADOR:
+2025-10-11 14:40:04,762 - SystemManager - INFO -    OK: 2025-10-11 14:40:01,053 - notificador - INFO - MODO PRUEBAS ACTIVADO - ENVIANDO REPORTE AL ADMINISTRADOR
+2025-10-11 14:40:04,763 - SystemManager - INFO -    OK: 2025-10-11 14:40:01,088 - notificador - INFO - ENVIANDO REPORTE DE PRUEBA AL ADMINISTRADOR...
+2025-10-11 14:40:04,763 - SystemManager - INFO -    OK: 2025-10-11 14:40:01,089 - notificador - INFO - Enviando WhatsApp a 5492974176615...
+2025-10-11 14:40:04,764 - SystemManager - INFO -    OK: 2025-10-11 14:40:01,509 - notificador - INFO - WhatsApp enviado correctamente.
+2025-10-11 14:40:04,764 - SystemManager - INFO -    OK: 2025-10-11 14:40:01,510 - notificador - INFO - Enviando Email a mmaik1987@gmail.com...
+2025-10-11 14:40:04,765 - SystemManager - INFO -    OK: 2025-10-11 14:40:04,581 - notificador - INFO - Email enviado a mmaik1987@gmail.com - REPORTE DE PRUEBA
+2025-10-11 14:40:04,765 - SystemManager - INFO -    OK: 2025-10-11 14:40:04,583 - notificador - INFO - RESUMEN DE ENVOS:
+2025-10-11 14:40:04,766 - SystemManager - INFO -    OK: 2025-10-11 14:40:04,584 - notificador - INFO -   WhatsApp exitosos: 1
+2025-10-11 14:40:04,766 - SystemManager - INFO -    OK: 2025-10-11 14:40:04,584 - notificador - INFO -   Emails exitosos: 1
+2025-10-11 14:40:04,767 - SystemManager - INFO -    OK: 2025-10-11 14:40:04,585 - notificador - INFO -     Sistema funcionando correctamente
+OK Notificador de Vencimientos
+
+Verificando conexión de WhatsApp...
+2025-10-11 14:40:07,462 - SystemManager - INFO - WhatsApp verificado y conectado correctamente
+OK WhatsApp conectado correctamente
+
+CREANDO SEÑAL DE TERMINACION...
+2025-10-11 14:40:07,463 - SystemManager - INFO - SENAL DE TERMINACION CREADA en Y:\system_completion.signal -  Notificando a auto_mount_service
+
+OK MODO AUTOMATICO COMPLETADO: 4/4 servicios
+Señal de terminacion creada - el contenedor se desmontara automaticamente
+2025-10-11 14:40:07,507 - veracrypt_audit - INFO - {"timestamp": "2025-10-11T14:40:07.507033", "event_type": "CONTAINER_COMMAND_EXECUTED", "severity": "INFO", "ip_address": null, "user": null, "details": {"command": "python auto_start_system.py automatic", "drive_letter": "Y", "success": true}}
+2025-10-11 14:40:07,507 - veracrypt_system - INFO - CONTAINER_COMMAND_EXECUTED | {"command": "python auto_start_system.py automatic", "drive_letter": "Y", "success": true}
+2025-10-11 14:40:07,507 - AutoMountService - INFO - SEÑAL DE TERMINACION DETECTADA INMEDIATAMENTE DESPUES DEL COMANDO
+2025-10-11 14:40:07,507 - AutoMountService - INFO - Informacion de terminacion: Sistema completo terminado - 2025-10-11 14:40:07
+Todos los procesos finalizados correctamente
+2025-10-11 14:40:07,508 - AutoMountService - INFO - Archivo de señal limpiado
+2025-10-11 14:40:07,508 - AutoMountService - INFO - Ejecutando stop automatico...
+2025-10-11 14:40:07,508 - AutoMountService - INFO - Ejecutando stop automatico del sistema...
+2025-10-11 14:40:07,997 - AutoMountService - INFO - OK Stop automatico ejecutado correctamente
+2025-10-11 14:40:07,997 - AutoMountService - INFO - Salida stop: 2025-10-11 14:40:07,700 - SystemManagerTXT - INFO - ================================================================================
+2025-10-11 14:40:07,700 - SystemManagerTXT - INFO - INICIO DEL SISTEMA DE NOTIFICACIONES
+2025-10-11 14:40:07,700 - SystemManagerTXT - INFO - Fecha: 2025-10-11 14:40:07
+2025-10-11 14:40:07,700 - SystemManagerTXT - INFO - Directorio: Y:\
+2025-10-11 14:40:07,700 - SystemManagerTXT - INFO - Python: 3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]
+2025-10-11 14:40:07,701 - SystemManagerTXT - INFO - ================================================================================
+Deteniendo sistema...
+2025-10-11 14:40:07,701 - SystemManager - INFO - ======================================================================
+2025-10-11 14:40:07,701 - SystemManager - INFO - DETENIENDO SISTEMA - MODO COMPLETO
+2025-10-11 14:40:07,701 - SystemManager - INFO - ======================================================================
+2025-10-11 14:40:07,701 - SystemManager - INFO - Limpieza agresiva de procesos residuales...
+2025-10-11 14:40:07,973 - SystemManager - INFO - Limpieza agresiva completada
+2025-10-11 14:40:07,974 - SystemManager - INFO - Sistema detenido correctamente
+2025-10-11 14:40:07,974 - SystemManager - INFO - Limpiado: system_status.json
+Sistema detenido correctamente
+2025-10-11 14:40:07,998 - AutoMountService - INFO - Desmontando contenedor automaticamente...
+2025-10-11 14:40:07,998 - AutoMountService - INFO - Deteniendo servicios antes del desmontaje...
+2025-10-11 14:40:07,998 - AutoMountService - INFO - Deteniendo servicios del contenedor...
+2025-10-11 14:40:08,367 - AutoMountService - INFO - OK Servicios del contenedor detenidos correctamente
+2025-10-11 14:40:08,367 - AutoMountService - INFO - Salida: 2025-10-11 14:40:08,138 - SystemManagerTXT - INFO - ================================================================================
+2025-10-11 14:40:08,139 - SystemManagerTXT - INFO - INICIO DEL SISTEMA DE NOTIFICACIONES
+2025-10-11 14:40:08,139 - SystemManagerTXT - INFO - Fecha: 2025-10-11 14:40:08
+2025-10-11 14:40:08,139 - SystemManagerTXT - INFO - Directorio: Y:\
+2025-10-11 14:40:08,139 - SystemManagerTXT - INFO - Python: 3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]
+2025-10-11 14:40:08,139 - SystemManagerTXT - INFO - ================================================================================
+Deteniendo sistema...
+2025-10-11 14:40:08,139 - SystemManager - INFO - ======================================================================
+2025-10-11 14:40:08,139 - SystemManager - INFO - DETENIENDO SISTEMA - MODO COMPLETO
+2025-10-11 14:40:08,139 - SystemManager - INFO - ======================================================================
+2025-10-11 14:40:08,140 - SystemManager - INFO - Limpieza agresiva de procesos residuales...
+2025-10-11 14:40:08,350 - SystemManager - INFO - Limpieza agresiva completada
+2025-10-11 14:40:08,350 - SystemManager - INFO - Sistema detenido correctamente
+2025-10-11 14:40:08,351 - SystemManager - INFO - Limpiado: system_status.json
+Sistema detenido correctamente
+2025-10-11 14:40:08,367 - AutoMountService - INFO - Procediendo con desmontaje...
+2025-10-11 14:40:11,368 - AutoMountService - INFO - Desmontando contenedor desde Y:...
+2025-10-11 14:40:11,615 - veracrypt_audit - INFO - {"timestamp": "2025-10-11T14:40:11.615074", "event_type": "AUTO_DISMOUNT_SUCCESS", "severity": "INFO", "ip_address": null, "user": null, "details": {"method": "auto_service", "drive_letter": "Y"}}
+2025-10-11 14:40:11,615 - veracrypt_system - INFO - AUTO_DISMOUNT_SUCCESS | {"method": "auto_service", "drive_letter": "Y"}
+2025-10-11 14:40:11,615 - AutoMountService - INFO - OK Contenedor desmontado
+2025-10-11 14:40:11,615 - AutoMountService - INFO - OK Proceso completo - contenedor desmontado
+2025-10-11 14:40:11,615 - veracrypt_audit - INFO - {"timestamp": "2025-10-11T14:40:11.615790", "event_type": "AUTO_DISMOUNT_AFTER_COMPLETION", "severity": "INFO", "ip_address": null, "user": null, "details": {"drive_letter": "Y", "reason": "processes_completed"}}
+2025-10-11 14:40:11,616 - veracrypt_system - INFO - AUTO_DISMOUNT_AFTER_COMPLETION | {"drive_letter": "Y", "reason": "processes_completed"}
+2025-10-11 14:40:11,616 - AutoMountService - INFO - OK Todos los comandos automaticos ejecutados exitosamente
+2025-10-11 14:40:13,893 - drive_manager - INFO - Unidades disponibles: ['D', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
+2025-10-11 14:40:13,896 - drive_manager - INFO - Unidades disponibles: ['D', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
+2025-10-11 14:40:13,896 - drive_manager - INFO - Unidades disponibles actualizadas: ['D', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
+2025-10-11 14:40:14,098 - AutoMountService - INFO - Contenedor no esta montado

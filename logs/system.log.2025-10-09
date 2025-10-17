@@ -1,0 +1,5 @@
+2025-10-09 19:01:14 - veracrypt_system - [INFO] - AUTO_MOUNT_SUCCESS | {"method": "auto_service", "drive_letter": "Y"}
+2025-10-09 19:04:02 - veracrypt_system - [INFO] - AUTO_DISMOUNT_SUCCESS | {"method": "auto_service", "drive_letter": "Y"}
+2025-10-09 19:12:41 - veracrypt_system - [INFO] - AUTO_MOUNT_SUCCESS | {"method": "auto_service", "drive_letter": "Y"}
+2025-10-09 19:13:26 - veracrypt_system - [WARNING] - CONTAINER_COMMAND_TIMEOUT | {"command": "python auto_start_system.py start", "drive_letter": "Y", "timeout_seconds": 45}
+2025-10-09 19:16:45 - veracrypt_system - [INFO] - AUTO_DISMOUNT_SUCCESS | {"method": "auto_service", "drive_letter": "Y"}

@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Control VeraCrypt</title>
+    <script crossorigin src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
+    <script crossorigin src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.5/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <div id="root"></div>
+    
+    <script type="text/babel">
+        const { useState, useEffect } = React;
+
+        // Funciones de autenticación
+        const getAuthToken = () => {
+            return localStorage.getItem('auth_token');
+        };
+        
+        const isTokenValid = () => {
+            const token = getAuthToken();
+            const expires = localStorage.getItem('token_expires');
+            if (!token || !expires) return false;
+            if (Date.now() > parseInt(expires)) return false;
+            return true;
+        };
+
+        const authenticatedFetch = async (url, options = {}) => {
+            const token = getAuthToken();
+            if (!token) {
+                window.location.href = '/';
+                return null;
+            }
+
+            const headers = {
+                ...options.headers,
+                'Authorization': `Bearer ${token}`,
+                'Content-Type': 'application/json',
+            };
+
+            try {
+                const response = await fetch(url, { ...options, headers });
+                if (response.status === 401) {
+                    localStorage.removeItem('auth_token');
+                    localStorage.removeItem('token_expires');
+                    window.location.href = '/';
+                    return null;
+                }
+                return response;
+            } catch (error) {
+                console.error('Error en petición:', error);
+                throw error;
+            }
+        };
+
+        const Icons = {
+            Shield: () => (
+                <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                </svg>
+            ),
+            Lock: () => (
+                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                </svg>
+            ),
+            Unlock: () => (
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 11V7a4 4 0 118 0m-4 8v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2z" />
+                </svg>
+            ),
+            HardDrive: () => (
+                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 19a2 2 0 01-2-2V7a2 2 0 012-2h4l2 2h4a2 2 0 012 2v1M5 19h14a2 2 0 002-2v-5a2 2 0 00-2-2H9a2 2 0 00-2 2v5a2 2 0 01-2 2z" />
+                </svg>
+            ),
+            CheckCircle: () => (
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+            ),
+            XCircle: () => (
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+            ),
+            RefreshCw: ({ className = '' }) => (
+                <svg className={`w-5 h-5 ${className}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+                </svg>
+            ),
+            Mail: () => (
+                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+            ),
+            Key: () => (
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z" />
+                </svg>
+            ),
+            Zap: () => (
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+            ),
+            Copy: () => (
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+            ),
+            LogOut: () => (
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" />
+                </svg>
+            ),
+            AlertTriangle: () => (
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L4.35 16.5c-.77.833.192 2.5 1.732 2.5z" />
+                </svg>
+            )
+        };
+
+        function VeraCryptPanel() {
+            const [loading, setLoading] = useState(false);
+            const [message, setMessage] = useState({ text: '', type: '' });
+            const [systemStatus, setSystemStatus] = useState({
+                veracrypt: { status: 'checking', message: 'Verificando...' },
+                container: { status: 'checking', message: 'Verificando...' },
+                drive: { status: 'checking', message: 'Verificando...', is_mounted: false },
+                email: { status: 'checking', message: 'Verificando...' }
+            });
+            const [showRotateModal, setShowRotateModal] = useState(false);
+            const [newGeneratedKey, setNewGeneratedKey] = useState('');
+
+            const isMounted = systemStatus.drive.is_mounted;
+            const isLoading = loading;
+
+            useEffect(() => {
+                if (!isTokenValid()) {
+                    window.location.href = '/';
+                    return;
+                }
+
+                checkSystemStatus();
+                const interval = setInterval(checkSystemStatus, 5002);
+                return () => clearInterval(interval);
+            }, []);
+
+            const checkSystemStatus = async () => {
+                try {
+                    const response = await authenticatedFetch('/api/status');
+                    if (!response) return;
+                    
+                    if (!response.ok) {
+                        throw new Error(`Error ${response.status}`);
+                    }
+                    const data = await response.json();
+                    setSystemStatus(data);
+                } catch (error) {
+                    console.error('Error al verificar estado:', error);
+                }
+            };
+
+            const handleLogout = async () => {
+                try {
+                    await authenticatedFetch('/api/logout', { method: 'POST' });
+                } catch (error) {
+                    console.error('Error al cerrar sesión:', error);
+                } finally {
+                    localStorage.removeItem('auth_token');
+                    localStorage.removeItem('token_expires');
+                    window.location.href = '/';
+                }
+            };
+
+            const handleRotateKey = async () => {
+                setLoading(true);
+                setMessage({ text: 'Generando nuevo keyfile para login web...', type: 'info' });
+
+                try {
+                    const response = await authenticatedFetch('/api/rotate-key', {
+                        method: 'POST'
+                    });
+
+                    if (!response) return;
+                    const data = await response.json();
+
+                    if (response.ok) {
+                        setNewGeneratedKey(data.new_key);
+                        setShowRotateModal(true);
+                        setMessage({ 
+                            text: 'Keyfile generado para login. Revisa tu email.', 
+                            type: 'success' 
+                        });
+                    } else {
+                        setMessage({ 
+                            text: `Error: ${data.error}`,
+                            type: 'error' 
+                        });
+                    }
+                } catch (error) {
+                    console.error('Error:', error);
+                    setMessage({ 
+                        text: 'Error de conexión al generar keyfile', 
+                        type: 'error' 
+                    });
+                } finally {
+                    setLoading(false);
+                }
+            };
+
+            const handleMount = async () => {
+                setLoading(true);
+                setMessage({ text: 'Montando contenedor con clave fija...', type: 'info' });
+
+                try {
+                    const response = await authenticatedFetch('/api/mount', {
+                        method: 'POST'
+                    });
+
+                    if (!response) return;
+                    const data = await response.json();
+
+                    if (response.ok) {
+                        setMessage({ 
+                            text: data.message || 'Contenedor montado exitosamente', 
+                            type: 'success' 
+                        });
+                        setTimeout(checkSystemStatus, 2000);
+                    } else {
+                        setMessage({ 
+                            text: `Error: ${data.error}`,
+                            type: 'error' 
+                        });
+                    }
+                } catch (error) {
+                    console.error('Error:', error);
+                    setMessage({ 
+                        text: 'Error de conexión al montar', 
+                        type: 'error' 
+                    });
+                } finally {
+                    setLoading(false);
+                }
+            };
+
+            const handleDismount = async () => {
+                setLoading(true);
+                setMessage({ text: 'Desmontando contenedor...', type: 'info' });
+
+                try {
+                    const response = await authenticatedFetch('/api/dismount', {
+                        method: 'POST'
+                    });
+
+                    if (!response) return;
+                    const data = await response.json();
+
+                    if (response.ok) {
+                        setMessage({ 
+                            text: data.message || 'Contenedor desmontado correctamente', 
+                            type: 'success' 
+                        });
+                        setTimeout(checkSystemStatus, 1000);
+                    } else {
+                        setMessage({ 
+                            text: `Error: ${data.error}`,
+                            type: 'error' 
+                        });
+                    }
+                } catch (error) {
+                    console.error('Error:', error);
+                    setMessage({ 
+                        text: 'Error de conexión al desmontar',
+                        type: 'error' 
+                    });
+                } finally {
+                    setLoading(false);
+                }
+            };
+
+            const copyToClipboard = (text) => {
+                navigator.clipboard.writeText(text).then(() => {
+                    setMessage({ text: 'Keyfile copiado al portapapeles', type: 'success' });
+                }).catch(() => {
+                    setMessage({ text: 'Error al copiar. Copia manualmente', type: 'error' });
+                });
+            };
+
+            const getStatusIcon = (status) => {
+                switch(status) {
+                    case 'ok':
+                    case 'available':
+                    case 'mounted':
+                        return <div className="text-green-500"><Icons.CheckCircle /></div>;
+                    case 'error':
+                        return <div className="text-red-500"><Icons.XCircle /></div>;
+                    case 'checking':
+                        return <div className="text-blue-500"><Icons.RefreshCw className="animate-spin" /></div>;
+                    default:
+                        return <div className="text-yellow-500"><Icons.AlertTriangle /></div>;
+                }
+            };
+
+            const getStatusColor = (status) => {
+                switch(status) {
+                    case 'ok':
+                    case 'available':
+                    case 'mounted':
+                        return 'text-green-400';
+                    case 'error':
+                        return 'text-red-400';
+                    case 'checking':
+                        return 'text-blue-400';
+                    default:
+                        return 'text-yellow-400';
+                }
+            };
+
+            return (
+                <div className="min-h-screen bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 p-6">
+                    <div className="max-w-4xl mx-auto">
+                        {/* Header */}
+                        <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-6 mb-6 border border-white/20 shadow-xl">
+                            <div className="flex items-center justify-between flex-wrap gap-4">
+                                <div>
+                                    <div className="flex items-center gap-3 mb-2">
+                                        <div className="text-purple-400"><Icons.Shield /></div>
+                                        <h1 className="text-3xl font-bold text-white">Panel VeraCrypt</h1>
+                                    </div>
+                                    <p className="text-purple-200">Sistema Simplificado: Clave Fija</p>
+                                </div>
+                                <div className="flex gap-3">
+                                    <button
+                                        onClick={handleRotateKey}
+                                        disabled={isLoading}
+                                        className="px-4 py-2 bg-gradient-to-r from-yellow-600 to-orange-600 hover:from-yellow-700 hover:to-orange-700 text-white rounded-lg flex items-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed transition-all shadow-lg"
+                                        title="Generar nuevo keyfile para login web"
+                                    >
+                                        <Icons.Zap />
+                                        Generar Keyfile Login
+                                    </button>
+                                    <button
+                                        onClick={handleLogout}
+                                        className="px-4 py-2 bg-red-600 hover:bg-red-700 text-white rounded-lg flex items-center gap-2 transition-all shadow-lg"
+                                        title="Cerrar sesión"
+                                    >
+                                        <Icons.LogOut />
+                                        Salir
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        {/* Estado del Sistema */}
+                        <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-6 mb-6 border border-white/20 shadow-lg">
+                            <div className="flex items-center justify-between mb-4">
+                                <h2 className="text-xl font-semibold text-white flex items-center gap-2">
+                                    <Icons.HardDrive />
+                                    Estado del Sistema
+                                </h2>
+                                <button
+                                    onClick={checkSystemStatus}
+                                    disabled={loading}
+                                    className="px-3 py-1 bg-purple-600 hover:bg-purple-700 text-white rounded-lg text-sm flex items-center gap-2 disabled:opacity-50 transition-all"
+                                >
+                                    <Icons.RefreshCw className={loading ? 'animate-spin' : ''} />
+                                    Actualizar
+                                </button>
+                            </div>
+
+                            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div className="bg-white/5 rounded-lg p-4 flex items-center justify-between hover:bg-white/10 transition-all">
+                                    <div className="flex items-center gap-3">
+                                        <div className="text-purple-400"><Icons.Shield /></div>
+                                        <div>
+                                            <p className="text-sm text-purple-200">VeraCrypt</p>
+                                            <p className={`font-medium ${getStatusColor(systemStatus.veracrypt.status)}`}>
+                                                {systemStatus.veracrypt.message}
+                                            </p>
+                                        </div>
+                                    </div>
+                                    {getStatusIcon(systemStatus.veracrypt.status)}
+                                </div>
+
+                                <div className="bg-white/5 rounded-lg p-4 flex items-center justify-between hover:bg-white/10 transition-all">
+                                    <div className="flex items-center gap-3">
+                                        <div className="text-blue-400"><Icons.Lock /></div>
+                                        <div>
+                                            <p className="text-sm text-purple-200">Contenedor</p>
+                                            <p className={`font-medium ${getStatusColor(systemStatus.container.status)}`}>
+                                                {systemStatus.container.message}
+                                            </p>
+                                        </div>
+                                    </div>
+                                    {getStatusIcon(systemStatus.container.status)}
+                                </div>
+
+                                <div className="bg-white/5 rounded-lg p-4 flex items-center justify-between hover:bg-white/10 transition-all">
+                                    <div className="flex items-center gap-3">
+                                        <div className="text-green-400"><Icons.HardDrive /></div>
+                                        <div>
+                                            <p className="text-sm text-purple-200">Unidad Y:</p>
+                                            <p className={`font-medium ${getStatusColor(systemStatus.drive.status)}`}>
+                                                {systemStatus.drive.message}
+                                            </p>
+                                        </div>
+                                    </div>
+                                    {getStatusIcon(systemStatus.drive.status)}
+                                </div>
+
+                                <div className="bg-white/5 rounded-lg p-4 flex items-center justify-between hover:bg-white/10 transition-all">
+                                    <div className="flex items-center gap-3">
+                                        <div className="text-yellow-400"><Icons.Mail /></div>
+                                        <div>
+                                            <p className="text-sm text-purple-200">Sistema Email</p>
+                                            <p className={`font-medium ${getStatusColor(systemStatus.email.status)}`}>
+                                                {systemStatus.email.message}
+                                            </p>
+                                        </div>
+                                    </div>
+                                    {getStatusIcon(systemStatus.email.status)}
+                                </div>
+                            </div>
+                        </div>
+
+                        {/* Panel de Control Principal */}
+                        <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-6 border border-white/20 shadow-lg">
+                            {!isMounted ? (
+                                <>
+                                    <h2 className="text-xl font-semibold text-white mb-4 flex items-center gap-2">
+                                        <Icons.Key />
+                                        Montar Contenedor Seguro
+                                    </h2>
+
+                                    <div className="mb-4 p-4 bg-blue-500/10 border border-blue-500/30 rounded-lg">
+                                        <p className="text-blue-200 text-sm mb-2">
+                                            <strong>Sistema Simplificado:</strong>
+                                        </p>
+                                        <ul className="text-blue-200 text-sm space-y-1 ml-4">
+                                            <li>• Contenedor: Usa SOLO clave fija (almacenada en config.json)</li>
+                                            <li>• Login web: Usa keyfile diario (este sistema)</li>
+                                            <li>• El keyfile NO afecta al contenedor</li>
+                                        </ul>
+                                    </div>
+
+                                    <button
+                                        onClick={handleMount}
+                                        disabled={isLoading}
+                                        className="w-full py-3 bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white font-semibold rounded-lg flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed transition-all transform hover:scale-[1.02] active:scale-[0.98] shadow-lg"
+                                    >
+                                        {isLoading ? (
+                                            <>
+                                                <Icons.RefreshCw className="animate-spin" />
+                                                Montando...
+                                            </>
+                                        ) : (
+                                            <>
+                                                <Icons.Unlock />
+                                                Montar Contenedor en Y:\
+                                            </>
+                                        )}
+                                    </button>
+                                </>
+                            ) : (
+                                <>
+                                    <div className="text-center mb-6">
+                                        <div className="inline-flex items-center justify-center w-16 h-16 bg-green-500/20 rounded-full mb-4">
+                                            <div className="text-green-400 text-2xl"><Icons.CheckCircle /></div>
+                                        </div>
+                                        <h2 className="text-2xl font-semibold text-white mb-2">
+                                            Contenedor Montado
+                                        </h2>
+                                        <p className="text-purple-200">
+                                            Tu carpeta segura está disponible en <span className="font-mono font-bold text-white">Y:\</span>
+                                        </p>
+                                    </div>
+
+                                    <div className="bg-green-500/10 border border-green-500/30 rounded-lg p-4 mb-6">
+                                        <p className="text-green-200 text-sm">
+                                            Puedes acceder a tus archivos en el explorador de Windows (unidad Y:)<br />
+                                            Recuerda desmontar el contenedor cuando termines
+                                        </p>
+                                    </div>
+
+                                    <button
+                                        onClick={handleDismount}
+                                        disabled={isLoading}
+                                        className="w-full py-3 bg-gradient-to-r from-red-600 to-orange-600 hover:from-red-700 hover:to-orange-700 text-white font-semibold rounded-lg flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed transition-all transform hover:scale-[1.02] active:scale-[0.98] shadow-lg"
+                                    >
+                                        {isLoading ? (
+                                            <>
+                                                <Icons.RefreshCw className="animate-spin" />
+                                                Desmontando...
+                                            </>
+                                        ) : (
+                                            <>
+                                                <Icons.Lock />
+                                                Desmontar Contenedor
+                                            </>
+                                        )}
+                                    </button>
+                                </>
+                            )}
+
+                            {message.text && (
+                                <div className={`mt-4 p-4 rounded-lg border ${
+                                    message.type === 'success' ? 'bg-green-500/10 border-green-500/30 text-green-200' :
+                                    message.type === 'error' ? 'bg-red-500/10 border-red-500/30 text-red-200' :
+                                    'bg-blue-500/10 border-blue-500/30 text-blue-200'
+                                }`}>
+                                    <div className="flex items-center gap-2">
+                                        {message.type === 'success' && <Icons.CheckCircle />}
+                                        {message.type === 'error' && <Icons.XCircle />}
+                                        <p className="font-medium">{message.text}</p>
+                                    </div>
+                                </div>
+                            )}
+                        </div>
+
+                        {/* Instrucciones */}
+                        <div className="mt-6 bg-white/5 backdrop-blur-lg rounded-xl p-6 border border-white/10">
+                            <h3 className="text-lg font-semibold text-white mb-3">Instrucciones de Uso</h3>
+                            <ul className="space-y-2 text-purple-200 text-sm">
+                                <li className="flex items-start gap-2">
+                                    <span className="text-purple-400 font-bold">1.</span>
+                                    <span>Ingresa con el keyfile del día (lo recibes por email)</span>
+                                </li>
+                                <li className="flex items-start gap-2">
+                                    <span className="text-purple-400 font-bold">2.</span>
+                                    <span>Haz clic en "Montar Contenedor" para acceder a Y:\</span>
+                                </li>
+                                <li className="flex items-start gap-2">
+                                    <span className="text-purple-400 font-bold">3.</span>
+                                    <span>Trabaja con tus archivos normalmente</span>
+                                </li>
+                                <li className="flex items-start gap-2">
+                                    <span className="text-purple-400 font-bold">4.</span>
+                                    <span>Haz clic en "Desmontar Contenedor" al terminar</span>
+                                </li>
+                                <li className="flex items-start gap-2">
+                                    <span className="text-yellow-400 font-bold">5.</span>
+                                    <span>Tu sesión expira automáticamente después de 1 hora</span>
+                                </li>
+                                <li className="flex items-start gap-2">
+                                    <span className="text-green-400 font-bold">✓</span>
+                                    <span><strong>Nuevo:</strong> El contenedor usa clave fija (no cambia). Solo el keyfile de login cambia diariamente.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    {/* Modal de Nuevo Keyfile */}
+                    {showRotateModal && (
+                        <div className="fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center p-4 z-50">
+                            <div className="bg-gradient-to-br from-slate-800 to-purple-900 rounded-2xl p-6 max-w-2xl w-full border border-white/20 shadow-2xl">
+                                <div className="flex items-center gap-3 mb-4">
+                                    <div className="text-yellow-400"><Icons.Key /></div>
+                                    <h3 className="text-2xl font-bold text-white">Nuevo Keyfile de Login</h3>
+                                </div>
+                                
+                                <div className="bg-white/10 rounded-lg p-4 mb-4">
+                                    <p className="text-purple-200 text-sm mb-2">Tu nuevo keyfile para login web:</p>
+                                    <div className="bg-black/30 rounded p-3 mb-3 font-mono text-sm text-white break-all">
+                                        {newGeneratedKey}
+                                    </div>
+                                    <button
+                                        onClick={() => copyToClipboard(newGeneratedKey)}
+                                        className="w-full py-2 bg-purple-600 hover:bg-purple-700 text-white rounded-lg flex items-center justify-center gap-2 transition-all"
+                                    >
+                                        <Icons.Copy />
+                                        Copiar Keyfile
+                                    </button>
+                                </div>
+
+                                <div className="bg-green-500/10 border border-green-500/30 rounded-lg p-4 mb-4">
+                                    <p className="text-green-200 text-sm">
+                                        El keyfile fue guardado<br />
+                                        Se envió una copia a tu email<br />
+                                        <strong>El contenedor NO fue modificado</strong><br /><br />
+                                        Debes cerrar sesión y volver a iniciar con el nuevo keyfile.
+                                    </p>
+                                </div>
+
+                                <div className="bg-blue-500/10 border border-blue-500/30 rounded-lg p-4 mb-4">
+                                    <p className="text-blue-200 text-sm">
+                                        <strong>Sistema Simplificado:</strong><br />
+                                        • Este keyfile es SOLO para login web<br />
+                                        • El contenedor sigue usando la clave fija<br />
+                                        • No necesitas actualizar nada más
+                                    </p>
+                                </div>
+
+                                <button
+                                    onClick={() => {
+                                        setShowRotateModal(false);
+                                        setNewGeneratedKey('');
+                                    }}
+                                    className="w-full py-3 bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white font-semibold rounded-lg transition-all"
+                                >
+                                    Entendido
+                                </button>
+                            </div>
+                        </div>
+                    )}
+                </div>
+            );
+        }
+
+        ReactDOM.render(<VeraCryptPanel />, document.getElementById('root'));
+    </script>
+</body>
+</html>

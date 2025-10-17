@@ -1,0 +1,294 @@
+2025-09-23 19:28:46,396 [INFO] - Generando nueva clave diaria (keyfile)...
+2025-09-23 19:28:46,398 [INFO] - Clave guardada en C:\SistemaSeguro\keys\key_20250923.txt
+2025-09-23 19:28:46,422 [INFO] - Clave encriptada con nonce de 12 bytes
+2025-09-23 19:28:46,434 [INFO] - Enviando email a mmaik1987@gmail.com...
+2025-09-23 19:28:51,761 [INFO] - Email enviado correctamente.
+2025-09-23 19:28:51,762 [INFO] - Proceso completado - Clave generada y enviada
+2025-09-24 12:38:44,155 [INFO] - Generando nueva clave diaria (keyfile)...
+2025-09-24 12:38:44,158 [INFO] - Clave guardada en C:\SistemaSeguro\keys\key_20250924.txt
+2025-09-24 12:38:44,187 [INFO] - Clave encriptada con nonce de 12 bytes
+2025-09-24 12:38:44,201 [INFO] - Enviando email a mmaik1987@gmail.com...
+2025-09-24 12:41:51,391 [INFO] - Generando nueva clave diaria (keyfile)...
+2025-09-24 12:41:51,392 [INFO] - Clave guardada en C:\SistemaSeguro\keys\key_20250924.txt
+2025-09-24 12:41:51,404 [INFO] - Clave encriptada con nonce de 12 bytes
+2025-09-24 12:41:51,412 [INFO] - Enviando email a mmaik1987@gmail.com...
+2025-09-24 12:41:54,380 [INFO] - Email enviado correctamente.
+2025-09-24 12:41:54,381 [INFO] - Proceso completado - Clave generada y enviada
+2025-09-24 12:43:26,273 [INFO] - Generando nueva clave diaria (keyfile)...
+2025-09-24 12:43:26,275 [INFO] - Clave guardada en C:\SistemaSeguro\keys\key_20250924.txt
+2025-09-24 12:43:26,286 [INFO] - Clave encriptada con nonce de 12 bytes
+2025-09-24 12:43:26,294 [INFO] - Enviando email a mmaik1987@gmail.com...
+2025-09-24 12:43:29,209 [INFO] - Email enviado correctamente.
+2025-09-24 12:43:29,210 [INFO] - Proceso completado - Clave generada y enviada
+2025-09-30 14:16:34,827 [INFO] - Generando nueva clave diaria (keyfile)...
+2025-09-30 14:16:34,829 [INFO] - Clave guardada en C:\SistemaSeguro\keys\key_20250930.txt
+2025-09-30 14:16:34,841 [INFO] - Clave encriptada con nonce de 12 bytes
+2025-09-30 14:16:34,851 [INFO] - Enviando email a mmaik1987@gmail.com...
+2025-09-30 14:16:38,486 [INFO] - Email enviado correctamente.
+2025-09-30 14:16:38,487 [INFO] - Proceso completado - Clave generada y enviada
+2025-09-30 14:44:30,291 [INFO] - Generando nueva clave diaria (keyfile)...
+2025-09-30 14:44:30,293 [INFO] - Clave guardada en C:\SistemaSeguro\keys\key_20250930.txt
+2025-09-30 14:44:30,303 [INFO] - Clave encriptada con nonce de 12 bytes
+2025-09-30 14:44:30,312 [INFO] - Enviando email a mmaik1987@gmail.com...
+2025-09-30 14:44:37,017 [INFO] - Email enviado correctamente.
+2025-09-30 14:44:37,018 [INFO] - Proceso completado - Clave generada y enviada
+2025-09-30 21:15:06 - DailyKeySender - INFO - ======================================================================
+2025-09-30 21:15:06 - DailyKeySender - INFO - INICIANDO GENERACIÓN DE CLAVE DIARIA
+2025-09-30 21:15:06 - DailyKeySender - INFO - ======================================================================
+2025-09-30 21:15:06 - DailyKeySender - INFO - Generando clave aleatoria de 64 bytes...
+2025-09-30 21:15:06 - DailyKeySender - INFO - ✓ Clave generada exitosamente (longitud: 88 caracteres)
+2025-09-30 21:15:06 - DailyKeySender - INFO - Guardando clave localmente...
+2025-09-30 21:15:06 - DailyKeySender - INFO - Clave guardada en: C:\SistemaSeguro\keys\key_20250930.txt
+2025-09-30 21:15:06 - DailyKeySender - WARNING - SEGURIDAD: Asegúrate de que solo tu usuario tenga acceso a C:\SistemaSeguro\keys. Ejecuta: icacls "C:\SistemaSeguro\keys" /inheritance:r /grant:r %USERNAME%:F
+2025-09-30 21:15:06 - DailyKeySender - INFO - ✓ Clave guardada: C:\SistemaSeguro\keys\key_20250930.txt
+2025-09-30 21:15:06 - DailyKeySender - INFO - Enviando clave por email...
+2025-09-30 21:15:06 - DailyKeySender - INFO - Conectando a smtp.gmail.com:587
+2025-09-30 21:15:08 - DailyKeySender - INFO - Autenticando como mybcompany.2025@gmail.com
+2025-09-30 21:15:08 - DailyKeySender - INFO - Enviando email a mmaik1987@gmail.com
+2025-09-30 21:15:10 - DailyKeySender - INFO - ✓ Email enviado exitosamente a mmaik1987@gmail.com
+2025-09-30 21:15:10 - DailyKeySender - INFO - ======================================================================
+2025-09-30 21:15:10 - DailyKeySender - INFO - ✓ PROCESO COMPLETADO EXITOSAMENTE
+2025-09-30 21:15:10 - DailyKeySender - INFO - ======================================================================
+2025-10-01 00:19:38 - DailyKeySender - INFO - ======================================================================
+2025-10-01 00:19:38 - DailyKeySender - INFO - INICIANDO GENERACIÓN DE CLAVE DIARIA
+2025-10-01 00:19:38 - DailyKeySender - INFO - ======================================================================
+2025-10-01 00:19:38 - DailyKeySender - INFO - Generando clave aleatoria de 64 bytes...
+2025-10-01 00:19:38 - DailyKeySender - INFO - ✓ Clave generada exitosamente (longitud: 88 caracteres)
+2025-10-01 00:19:38 - DailyKeySender - INFO - Guardando clave localmente...
+2025-10-01 00:19:38 - DailyKeySender - INFO - Clave guardada en: C:\SistemaSeguro\keys\key_20251001.txt
+2025-10-01 00:19:38 - DailyKeySender - WARNING - SEGURIDAD: Asegúrate de que solo tu usuario tenga acceso a C:\SistemaSeguro\keys. Ejecuta: icacls "C:\SistemaSeguro\keys" /inheritance:r /grant:r %USERNAME%:F
+2025-10-01 00:19:38 - DailyKeySender - INFO - ✓ Clave guardada: C:\SistemaSeguro\keys\key_20251001.txt
+2025-10-01 00:19:38 - DailyKeySender - INFO - Enviando clave por email...
+2025-10-01 00:19:38 - DailyKeySender - INFO - Conectando a smtp.gmail.com:587
+2025-10-01 00:19:38 - DailyKeySender - INFO - Autenticando como mybcompany.2025@gmail.com
+2025-10-01 00:19:39 - DailyKeySender - INFO - Enviando email a mmaik1987@gmail.com
+2025-10-01 00:19:41 - DailyKeySender - INFO - ✓ Email enviado exitosamente a mmaik1987@gmail.com
+2025-10-01 00:19:41 - DailyKeySender - INFO - ======================================================================
+2025-10-01 00:19:41 - DailyKeySender - INFO - ✓ PROCESO COMPLETADO EXITOSAMENTE
+2025-10-01 00:19:41 - DailyKeySender - INFO - ======================================================================
+2025-10-01 19:00:13 - DailyKeySender - INFO - ======================================================================
+2025-10-01 19:00:13 - DailyKeySender - INFO - INICIANDO GENERACIÓN DE CLAVE DIARIA
+2025-10-01 19:00:13 - DailyKeySender - INFO - ======================================================================
+2025-10-01 19:00:13 - DailyKeySender - INFO - Generando clave aleatoria de 64 bytes...
+2025-10-01 19:00:13 - DailyKeySender - INFO - ✓ Clave generada exitosamente (longitud: 88 caracteres)
+2025-10-01 19:00:13 - DailyKeySender - INFO - Guardando clave localmente...
+2025-10-01 19:00:13 - DailyKeySender - INFO - Clave guardada en: C:\SistemaSeguro\keys\key_20251001.txt
+2025-10-01 19:00:13 - DailyKeySender - WARNING - SEGURIDAD: Asegúrate de que solo tu usuario tenga acceso a C:\SistemaSeguro\keys. Ejecuta: icacls "C:\SistemaSeguro\keys" /inheritance:r /grant:r %USERNAME%:F
+2025-10-01 19:00:13 - DailyKeySender - INFO - ✓ Clave guardada: C:\SistemaSeguro\keys\key_20251001.txt
+2025-10-01 19:00:13 - DailyKeySender - INFO - Enviando clave por email...
+2025-10-01 19:00:13 - DailyKeySender - INFO - Conectando a smtp.gmail.com:587
+2025-10-01 19:00:13 - DailyKeySender - INFO - Autenticando como mybcompany.2025@gmail.com
+2025-10-01 19:00:14 - DailyKeySender - INFO - Enviando email a mmaik1987@gmail.com
+2025-10-01 19:00:16 - DailyKeySender - INFO - ✓ Email enviado exitosamente a mmaik1987@gmail.com
+2025-10-01 19:00:16 - DailyKeySender - INFO - ======================================================================
+2025-10-01 19:00:16 - DailyKeySender - INFO - ✓ PROCESO COMPLETADO EXITOSAMENTE
+2025-10-01 19:00:16 - DailyKeySender - INFO - ======================================================================
+2025-10-02 01:22:18 - DailyKeySender - INFO - ======================================================================
+2025-10-02 01:22:18 - DailyKeySender - INFO - INICIANDO GENERACIÓN DE CLAVE DIARIA
+2025-10-02 01:22:18 - DailyKeySender - INFO - ======================================================================
+2025-10-02 01:22:18 - DailyKeySender - INFO - Generando clave aleatoria de 64 bytes...
+2025-10-02 01:22:18 - DailyKeySender - INFO - ✓ Clave generada exitosamente (longitud: 88 caracteres)
+2025-10-02 01:22:18 - DailyKeySender - INFO - Guardando clave localmente...
+2025-10-02 01:22:18 - DailyKeySender - INFO - Clave guardada en: C:\SistemaSeguro\keys\key_20251002.txt
+2025-10-02 01:22:18 - DailyKeySender - WARNING - SEGURIDAD: Asegúrate de que solo tu usuario tenga acceso a C:\SistemaSeguro\keys. Ejecuta: icacls "C:\SistemaSeguro\keys" /inheritance:r /grant:r %USERNAME%:F
+2025-10-02 01:22:18 - DailyKeySender - INFO - ✓ Clave guardada: C:\SistemaSeguro\keys\key_20251002.txt
+2025-10-02 01:22:18 - DailyKeySender - INFO - Enviando clave por email...
+2025-10-02 01:22:18 - DailyKeySender - INFO - Conectando a smtp.gmail.com:587
+2025-10-02 01:22:19 - DailyKeySender - INFO - Autenticando como mybcompany.2025@gmail.com
+2025-10-02 01:22:20 - DailyKeySender - INFO - Enviando email a mmaik1987@gmail.com
+2025-10-02 01:22:21 - DailyKeySender - INFO - ✓ Email enviado exitosamente a mmaik1987@gmail.com
+2025-10-02 01:22:21 - DailyKeySender - INFO - ======================================================================
+2025-10-02 01:22:21 - DailyKeySender - INFO - ✓ PROCESO COMPLETADO EXITOSAMENTE
+2025-10-02 01:22:21 - DailyKeySender - INFO - ======================================================================
+2025-10-02 01:55:45 - INFO - ======================================================================
+2025-10-02 01:55:45 - INFO - ROTACIÓN DIARIA DE CLAVE - PROCESO INTEGRADO
+2025-10-02 01:55:45 - INFO - ======================================================================
+2025-10-02 01:55:45 - WARNING - ⚠ No hay clave anterior - primer uso del sistema
+2025-10-02 01:55:45 - INFO - Generando nueva clave...
+2025-10-02 01:55:45 - INFO - ✓ Nueva clave generada (88 caracteres)
+2025-10-02 01:55:45 - INFO - Nueva clave guardada: C:\SistemaSeguro\keys\key_20251002.txt
+2025-10-02 01:55:45 - INFO - → Primer uso: crea el contenedor con create_container.bat
+2025-10-02 01:55:45 - INFO - Enviando nueva clave por email...
+2025-10-02 01:55:45 - INFO - Enviando email a mmaik1987@gmail.com...
+2025-10-02 01:55:48 - INFO - ✓ Email enviado exitosamente
+2025-10-02 01:55:48 - INFO - ======================================================================
+2025-10-02 01:55:48 - INFO - ✓ PROCESO COMPLETADO EXITOSAMENTE
+2025-10-02 01:55:48 - INFO - ======================================================================
+2025-10-02 02:10:55 - INFO - ======================================================================
+2025-10-02 02:10:55 - INFO - ROTACIÓN DIARIA DE CLAVE - PROCESO INTEGRADO
+2025-10-02 02:10:55 - INFO - ======================================================================
+2025-10-02 02:10:55 - INFO - ✓ Clave anterior encontrada (88 caracteres)
+2025-10-02 02:10:55 - INFO - Generando nueva clave...
+2025-10-02 02:10:55 - INFO - ✓ Nueva clave generada (88 caracteres)
+2025-10-02 02:10:55 - INFO - Nueva clave guardada: C:\SistemaSeguro\keys\key_20251002.txt
+2025-10-02 02:10:55 - INFO - Cambiando contraseña del contenedor...
+2025-10-02 02:10:58 - ERROR - Error al cambiar contraseña (código 1)
+2025-10-02 02:10:58 - ERROR - Causa: Contraseña anterior incorrecta
+2025-10-02 02:10:58 - ERROR - ⚠ No se pudo cambiar la contraseña del contenedor
+2025-10-02 02:10:58 - ERROR -   El contenedor seguirá usando la clave anterior
+2025-10-02 02:10:58 - ERROR -   Intenta ejecutar change_container_password.py manualmente
+2025-10-02 02:10:58 - INFO - Enviando nueva clave por email...
+2025-10-02 02:10:58 - INFO - Enviando email a mmaik1987@gmail.com...
+2025-10-02 02:11:02 - INFO - ✓ Email enviado exitosamente
+2025-10-02 02:11:02 - INFO - ======================================================================
+2025-10-02 02:11:02 - INFO - ✓ PROCESO COMPLETADO EXITOSAMENTE
+2025-10-02 02:11:02 - INFO - ======================================================================
+2025-10-02 02:12:35 - INFO - ======================================================================
+2025-10-02 02:12:35 - INFO - ROTACIÓN DIARIA DE CLAVE - PROCESO INTEGRADO
+2025-10-02 02:12:35 - INFO - ======================================================================
+2025-10-02 02:12:35 - INFO - ✓ Clave anterior encontrada (88 caracteres)
+2025-10-02 02:12:35 - INFO - Generando nueva clave...
+2025-10-02 02:12:35 - INFO - ✓ Nueva clave generada (88 caracteres)
+2025-10-02 02:12:35 - INFO - Nueva clave guardada: C:\SistemaSeguro\keys\key_20251002.txt
+2025-10-02 02:12:35 - INFO - Cambiando contraseña del contenedor...
+2025-10-02 02:12:40 - ERROR - Error al cambiar contraseña (código 1)
+2025-10-02 02:12:40 - ERROR - Causa: Contraseña anterior incorrecta
+2025-10-02 02:12:40 - ERROR - ⚠ No se pudo cambiar la contraseña del contenedor
+2025-10-02 02:12:40 - ERROR -   El contenedor seguirá usando la clave anterior
+2025-10-02 02:12:40 - ERROR -   Intenta ejecutar change_container_password.py manualmente
+2025-10-02 02:12:40 - INFO - Enviando nueva clave por email...
+2025-10-02 02:12:40 - INFO - Enviando email a mmaik1987@gmail.com...
+2025-10-02 02:12:44 - INFO - ✓ Email enviado exitosamente
+2025-10-02 02:12:44 - INFO - ======================================================================
+2025-10-02 02:12:44 - INFO - ✓ PROCESO COMPLETADO EXITOSAMENTE
+2025-10-02 02:12:44 - INFO - ======================================================================
+2025-10-02 19:14:57 - INFO - ======================================================================
+2025-10-02 19:14:57 - INFO - ROTACIÓN DIARIA DE KEYFILE - SISTEMA CLAVE FIJA + KEYFILE
+2025-10-02 19:14:57 - INFO - ======================================================================
+2025-10-02 19:14:57 - INFO - ✓ Clave fija cargada
+2025-10-02 19:14:57 - INFO - ✓ Keyfile anterior encontrado (88 caracteres)
+2025-10-02 19:14:57 - INFO - Generando nuevo keyfile...
+2025-10-02 19:14:57 - INFO - ✓ Nuevo keyfile generado (88 caracteres)
+2025-10-02 19:14:57 - INFO - Nueva clave guardada: C:\SistemaSeguro\keys\key_20251002.txt
+2025-10-02 19:14:57 - WARNING - ⚠ Contenedor no encontrado - ejecuta create_container.bat primero
+2025-10-02 19:14:57 - INFO - Enviando nuevo keyfile por email...
+2025-10-02 19:14:57 - INFO - Enviando email a mmaik1987@gmail.com...
+2025-10-02 19:15:00 - INFO - ✓ Email enviado exitosamente
+2025-10-02 19:15:00 - INFO - ======================================================================
+2025-10-02 19:15:00 - INFO - ✓ PROCESO COMPLETADO EXITOSAMENTE
+2025-10-02 19:15:00 - INFO - ======================================================================
+2025-10-02 19:27:42 - INFO - ======================================================================
+2025-10-02 19:27:42 - INFO - ROTACIÓN DIARIA DE KEYFILE - SISTEMA CLAVE FIJA + KEYFILE
+2025-10-02 19:27:42 - INFO - ======================================================================
+2025-10-02 19:27:42 - INFO - ✓ Clave fija cargada
+2025-10-02 19:27:42 - WARNING - ⚠ No hay keyfile anterior - primer uso del sistema
+2025-10-02 19:27:42 - INFO - Generando nuevo keyfile...
+2025-10-02 19:27:42 - INFO - ✓ Nuevo keyfile generado (88 caracteres)
+2025-10-02 19:27:42 - INFO - Nueva clave guardada: C:\SistemaSeguro\keys\key_20251002.txt
+2025-10-02 19:27:42 - INFO - → Primer uso: crea el contenedor con create_container.bat
+2025-10-02 19:27:42 - INFO - Enviando nuevo keyfile por email...
+2025-10-02 19:27:42 - INFO - Enviando email a mmaik1987@gmail.com...
+2025-10-02 19:27:46 - INFO - ✓ Email enviado exitosamente
+2025-10-02 19:27:46 - INFO - ======================================================================
+2025-10-02 19:27:46 - INFO - ✓ PROCESO COMPLETADO EXITOSAMENTE
+2025-10-02 19:27:46 - INFO - ======================================================================
+2025-10-02 19:44:36 - INFO - ======================================================================
+2025-10-02 19:44:36 - INFO - ROTACIÓN DIARIA DE KEYFILE - SISTEMA CLAVE FIJA + KEYFILE
+2025-10-02 19:44:36 - INFO - ======================================================================
+2025-10-02 19:44:36 - INFO - ✓ Clave fija cargada
+2025-10-02 19:44:36 - INFO - ✓ Keyfile anterior encontrado (88 caracteres)
+2025-10-02 19:44:36 - INFO - Generando nuevo keyfile...
+2025-10-02 19:44:36 - INFO - ✓ Nuevo keyfile generado (88 caracteres)
+2025-10-02 19:44:36 - INFO - Nueva clave guardada: C:\SistemaSeguro\keys\key_20251002.txt
+2025-10-02 19:44:36 - WARNING - ⚠ Contenedor no encontrado - ejecuta create_container.bat primero
+2025-10-02 19:44:36 - INFO - Enviando nuevo keyfile por email...
+2025-10-02 19:44:36 - INFO - Enviando email a mmaik1987@gmail.com...
+2025-10-02 19:44:39 - INFO - ✓ Email enviado exitosamente
+2025-10-02 19:44:39 - INFO - ======================================================================
+2025-10-02 19:44:39 - INFO - ✓ PROCESO COMPLETADO EXITOSAMENTE
+2025-10-02 19:44:39 - INFO - ======================================================================
+2025-10-03 20:44:10 - INFO - ======================================================================
+2025-10-03 20:44:10 - INFO - ROTACIÓN DIARIA DE KEYFILE - SISTEMA CLAVE FIJA + KEYFILE
+2025-10-03 20:44:10 - INFO - ======================================================================
+2025-10-03 20:44:10 - INFO - ✓ Clave fija cargada
+2025-10-03 20:44:10 - INFO - ✓ Keyfile anterior encontrado (88 caracteres)
+2025-10-03 20:44:10 - INFO - Generando nuevo keyfile...
+2025-10-03 20:44:10 - INFO - ✓ Nuevo keyfile generado (88 caracteres)
+2025-10-03 20:44:10 - INFO - Nueva clave guardada: C:\SistemaSeguro\keys\key_20251003.txt
+2025-10-03 20:44:10 - INFO - Desmontando contenedor si está montado...
+2025-10-03 20:44:10 - INFO - Cambiando keyfile del contenedor...
+2025-10-03 20:44:39 - ERROR - No se pudo montar con keyfile antiguo (código 1)
+2025-10-03 20:44:39 - ERROR - ⚠ No se pudo cambiar el keyfile del contenedor
+2025-10-03 20:44:39 - ERROR -   El contenedor seguirá usando el keyfile anterior
+2025-10-03 20:44:39 - INFO - Enviando nuevo keyfile por email...
+2025-10-03 20:44:39 - INFO - Enviando email a mmaik1987@gmail.com...
+2025-10-03 20:44:43 - INFO - ✓ Email enviado exitosamente
+2025-10-03 20:44:43 - INFO - ======================================================================
+2025-10-03 20:44:43 - INFO - ✓ PROCESO COMPLETADO EXITOSAMENTE
+2025-10-03 20:44:43 - INFO - ======================================================================
+2025-10-04 00:48:03 - INFO - ======================================================================
+2025-10-04 00:48:03 - INFO - GENERACIÓN DE CÓDIGO DE ACCESO DIARIO
+2025-10-04 00:48:03 - INFO - Sistema: Solo para login web (NO afecta contenedor)
+2025-10-04 00:48:03 - INFO - ======================================================================
+2025-10-04 00:48:03 - INFO - Generando nuevo código de acceso...
+2025-10-04 00:48:03 - INFO - ✓ Código generado (88 caracteres)
+2025-10-04 00:48:03 - INFO - ✓ Keyfile guardado: C:\SistemaSeguro\keys\key_20251004.txt
+2025-10-04 00:48:03 - INFO - Enviando código por email...
+2025-10-04 00:48:03 - INFO - Enviando email a mmaik1987@gmail.com...
+2025-10-04 00:48:07 - INFO - ✓ Email enviado exitosamente
+2025-10-04 00:48:07 - INFO - ======================================================================
+2025-10-04 00:48:07 - INFO - ✓ PROCESO COMPLETADO EXITOSAMENTE
+2025-10-04 00:48:07 - INFO - ======================================================================
+2025-10-04 00:48:07 - INFO - 
+2025-10-04 00:48:07 - INFO - IMPORTANTE:
+2025-10-04 00:48:07 - INFO -   • Este código es SOLO para el login web
+2025-10-04 00:48:07 - INFO -   • NO modifica el contenedor VeraCrypt
+2025-10-04 00:48:07 - INFO -   • El contenedor usa la clave fija de config.json
+2025-10-04 00:48:07 - INFO - 
+2025-10-04 01:05:49 - INFO - ======================================================================
+2025-10-04 01:05:49 - INFO - GENERACIÓN DE CÓDIGO DE ACCESO DIARIO
+2025-10-04 01:05:49 - INFO - Sistema: Solo para login web (NO afecta contenedor)
+2025-10-04 01:05:49 - INFO - ======================================================================
+2025-10-04 01:05:49 - INFO - Generando nuevo código de acceso...
+2025-10-04 01:05:49 - INFO - ✓ Código generado (88 caracteres)
+2025-10-04 01:05:49 - INFO - ✓ Keyfile guardado: C:\SistemaSeguro\keys\key_20251004.txt
+2025-10-04 01:05:49 - INFO - Enviando código por email...
+2025-10-04 01:05:49 - INFO - Enviando email a mmaik1987@gmail.com...
+2025-10-04 01:05:53 - INFO - ✓ Email enviado exitosamente
+2025-10-04 01:05:53 - INFO - ======================================================================
+2025-10-04 01:05:53 - INFO - ✓ PROCESO COMPLETADO EXITOSAMENTE
+2025-10-04 01:05:53 - INFO - ======================================================================
+2025-10-04 01:05:53 - INFO - 
+2025-10-04 01:05:53 - INFO - IMPORTANTE:
+2025-10-04 01:05:53 - INFO -   • Este código es SOLO para el login web
+2025-10-04 01:05:53 - INFO -   • NO modifica el contenedor VeraCrypt
+2025-10-04 01:05:53 - INFO -   • El contenedor usa la clave fija de config.json
+2025-10-04 01:05:53 - INFO - 
+2025-10-04 01:12:42 - INFO - ======================================================================
+2025-10-04 01:12:42 - INFO - GENERACIÓN DE CÓDIGO DE ACCESO DIARIO
+2025-10-04 01:12:42 - INFO - Sistema: Solo para login web (NO afecta contenedor)
+2025-10-04 01:12:42 - INFO - ======================================================================
+2025-10-04 01:12:42 - INFO - Generando nuevo código de acceso...
+2025-10-04 01:12:42 - INFO - ✓ Código generado (88 caracteres)
+2025-10-04 01:12:42 - INFO - ✓ Keyfile guardado: C:\SistemaSeguro\keys\key_20251004.txt
+2025-10-04 01:12:42 - INFO - Enviando código por email...
+2025-10-04 01:12:42 - INFO - Enviando email a mmaik1987@gmail.com...
+2025-10-04 01:12:45 - INFO - ✓ Email enviado exitosamente
+2025-10-04 01:12:45 - INFO - ======================================================================
+2025-10-04 01:12:45 - INFO - ✓ PROCESO COMPLETADO EXITOSAMENTE
+2025-10-04 01:12:45 - INFO - ======================================================================
+2025-10-04 01:12:45 - INFO - 
+2025-10-04 01:12:45 - INFO - IMPORTANTE:
+2025-10-04 01:12:45 - INFO -   • Este código es SOLO para el login web
+2025-10-04 01:12:45 - INFO -   • NO modifica el contenedor VeraCrypt
+2025-10-04 01:12:45 - INFO -   • El contenedor usa la clave fija de config.json
+2025-10-04 01:12:45 - INFO - 
+2025-10-04 20:48:58 - INFO - ======================================================================
+2025-10-04 20:48:58 - INFO - GENERACIÓN DE CÓDIGO DE ACCESO DIARIO
+2025-10-04 20:48:58 - INFO - Sistema: Solo para login web (NO afecta contenedor)
+2025-10-04 20:48:58 - INFO - ======================================================================
+2025-10-04 20:48:58 - INFO - Generando nuevo código de acceso...
+2025-10-04 20:48:58 - INFO - ✓ Código generado (88 caracteres)
+2025-10-04 20:48:58 - INFO - ✓ Keyfile guardado: C:\SistemaSeguro\keys\key_20251004.txt
+2025-10-04 20:48:58 - INFO - Enviando código por email...
+2025-10-04 20:48:58 - INFO - Enviando email a mmaik1987@gmail.com...
+2025-10-04 20:49:02 - INFO - ✓ Email enviado exitosamente
+2025-10-04 20:49:02 - INFO - ======================================================================
+2025-10-04 20:49:02 - INFO - ✓ PROCESO COMPLETADO EXITOSAMENTE
+2025-10-04 20:49:02 - INFO - ======================================================================
+2025-10-04 20:49:02 - INFO - 
+2025-10-04 20:49:02 - INFO - IMPORTANTE:
+2025-10-04 20:49:02 - INFO -   • Este código es SOLO para el login web
+2025-10-04 20:49:02 - INFO -   • NO modifica el contenedor VeraCrypt
+2025-10-04 20:49:02 - INFO -   • El contenedor usa la clave fija de config.json
+2025-10-04 20:49:02 - INFO - 

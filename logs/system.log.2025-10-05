@@ -1,0 +1,8 @@
+2025-10-05 10:44:43 - veracrypt_system - [INFO] - SERVER_STARTED | {"version": "2.0.0"}
+2025-10-05 10:45:25 - veracrypt_system - [INFO] - LOGIN_SUCCESS | IP: 127.0.0.1 | {"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+2025-10-05 10:45:38 - veracrypt_system - [INFO] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": true}
+2025-10-05 10:45:43 - veracrypt_system - [INFO] - DISMOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "dismount", "success": true}
+2025-10-05 11:45:27 - veracrypt_system - [WARNING] - SECURITY_ALERT | IP: 127.0.0.1 | {"reason": "Invalid or expired token"}
+2025-10-05 23:08:47 - veracrypt_system - [INFO] - LOGIN_SUCCESS | IP: 127.0.0.1 | {"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+2025-10-05 23:09:06 - veracrypt_system - [INFO] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": true}
+2025-10-05 23:09:10 - veracrypt_system - [INFO] - DISMOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "dismount", "success": true}

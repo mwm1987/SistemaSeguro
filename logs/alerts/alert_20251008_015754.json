@@ -1,0 +1,12 @@
+{
+  "timestamp": "2025-10-08T01:57:54.183351",
+  "event_type": "MOUNT_CONTAINER",
+  "severity": "ERROR",
+  "ip_address": "127.0.0.1",
+  "user": null,
+  "details": {
+    "operation": "mount",
+    "success": false,
+    "error": "El servicio automático falló: Código: 1 | Salida: ERROR: Este servicio requiere permisos de Administrador\nEjecuta como administrador o usa la tarea programada"
+  }
+}

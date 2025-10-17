@@ -1,0 +1,244 @@
+2025-10-07 16:33:40 - veracrypt_system - [INFO] - SERVER_STARTED | {"version": "2.0.0"}
+2025-10-07 16:35:10 - INFO - ======================================================================
+2025-10-07 16:35:10 - INFO - GENERACIÓN DE CÓDIGO DE ACCESO DIARIO
+2025-10-07 16:35:10 - INFO - Sistema: Solo para login web (NO afecta contenedor)
+2025-10-07 16:35:10 - INFO - ======================================================================
+2025-10-07 16:35:10 - INFO - Generando nuevo código de acceso...
+2025-10-07 16:35:10 - INFO - ✓ Código generado (88 caracteres)
+2025-10-07 16:35:10 - INFO - ✓ Keyfile guardado: C:\SistemaSeguro\keys\key_20251007.txt
+2025-10-07 16:35:10 - INFO - Enviando código por email...
+2025-10-07 16:35:10 - INFO - Enviando email a mmaik1987@gmail.com...
+2025-10-07 16:35:36 - ERROR - ======================================================================
+2025-10-07 16:35:36 - ERROR - ✗ ERROR CRÍTICO
+2025-10-07 16:35:36 - ERROR - ======================================================================
+2025-10-07 16:35:36 - ERROR - Detalles: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+Traceback (most recent call last):
+  File "C:\SistemaSeguro\integrated_daily_rotation.py", line 251, in main
+    send_email(config, new_key, logger)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\SistemaSeguro\integrated_daily_rotation.py", line 215, in send_email
+    with smtplib.SMTP(email_cfg['smtp_host'], email_cfg['smtp_port'], timeout=30) as server:
+         ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Python313\Lib\smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+                                    self.source_address)
+                                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "C:\Python313\Lib\socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+TimeoutError: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+2025-10-07 16:39:05 - veracrypt_system - [INFO] - SERVER_STARTED | {"version": "2.0.0"}
+2025-10-07 16:48:20 - veracrypt_system - [INFO] - SERVER_STARTED | {"version": "2.0.0"}
+2025-10-07 16:49:05 - INFO - ======================================================================
+2025-10-07 16:49:05 - INFO - GENERACIÓN DE CÓDIGO DE ACCESO DIARIO
+2025-10-07 16:49:05 - INFO - Sistema: Solo para login web (NO afecta contenedor)
+2025-10-07 16:49:05 - INFO - ======================================================================
+2025-10-07 16:49:05 - INFO - Generando nuevo código de acceso...
+2025-10-07 16:49:05 - INFO - ✓ Código generado (88 caracteres)
+2025-10-07 16:49:05 - INFO - ✓ Keyfile guardado: C:\SistemaSeguro\keys\key_20251007.txt
+2025-10-07 16:49:05 - INFO - Enviando código por email...
+2025-10-07 16:49:05 - INFO - Enviando email a mmaik1987@gmail.com...
+2025-10-07 16:49:47 - ERROR - ======================================================================
+2025-10-07 16:49:47 - ERROR - ✗ ERROR CRÍTICO
+2025-10-07 16:49:47 - ERROR - ======================================================================
+2025-10-07 16:49:47 - ERROR - Detalles: _ssl.c:1018: The handshake operation timed out
+Traceback (most recent call last):
+  File "C:\SistemaSeguro\integrated_daily_rotation.py", line 251, in main
+    send_email(config, new_key, logger)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\SistemaSeguro\integrated_daily_rotation.py", line 216, in send_email
+    server.starttls()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Python313\Lib\smtplib.py", line 779, in starttls
+    self.sock = context.wrap_socket(self.sock,
+                ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+                                    server_hostname=self._host)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Python313\Lib\ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Python313\Lib\ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+TimeoutError: _ssl.c:1018: The handshake operation timed out
+2025-10-07 16:50:36 - INFO - ======================================================================
+2025-10-07 16:50:36 - INFO - GENERACIÓN DE CÓDIGO DE ACCESO DIARIO
+2025-10-07 16:50:36 - INFO - Sistema: Solo para login web (NO afecta contenedor)
+2025-10-07 16:50:36 - INFO - ======================================================================
+2025-10-07 16:50:36 - INFO - Generando nuevo código de acceso...
+2025-10-07 16:50:36 - INFO - ✓ Código generado (88 caracteres)
+2025-10-07 16:50:36 - INFO - ✓ Keyfile guardado: C:\SistemaSeguro\keys\key_20251007.txt
+2025-10-07 16:50:36 - INFO - Enviando código por email...
+2025-10-07 16:50:36 - INFO - Enviando email a mmaik1987@gmail.com...
+2025-10-07 16:51:08 - ERROR - ======================================================================
+2025-10-07 16:51:08 - ERROR - ✗ ERROR CRÍTICO
+2025-10-07 16:51:08 - ERROR - ======================================================================
+2025-10-07 16:51:08 - ERROR - Detalles: _ssl.c:1018: The handshake operation timed out
+Traceback (most recent call last):
+  File "C:\SistemaSeguro\integrated_daily_rotation.py", line 251, in main
+    send_email(config, new_key, logger)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\SistemaSeguro\integrated_daily_rotation.py", line 216, in send_email
+    server.starttls()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Python313\Lib\smtplib.py", line 779, in starttls
+    self.sock = context.wrap_socket(self.sock,
+                ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+                                    server_hostname=self._host)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Python313\Lib\ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Python313\Lib\ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+TimeoutError: _ssl.c:1018: The handshake operation timed out
+2025-10-07 16:53:25 - veracrypt_system - [INFO] - SERVER_STARTED | {"version": "2.0.0"}
+2025-10-07 16:54:09 - INFO - ======================================================================
+2025-10-07 16:54:09 - INFO - GENERACIÓN DE CÓDIGO DE ACCESO DIARIO
+2025-10-07 16:54:09 - INFO - Sistema: Solo para login web (NO afecta contenedor)
+2025-10-07 16:54:09 - INFO - ======================================================================
+2025-10-07 16:54:09 - INFO - Generando nuevo código de acceso...
+2025-10-07 16:54:09 - INFO - ✓ Código generado (88 caracteres)
+2025-10-07 16:54:09 - INFO - ✓ Keyfile guardado: C:\SistemaSeguro\keys\key_20251007.txt
+2025-10-07 16:54:09 - INFO - Enviando código por email...
+2025-10-07 16:54:09 - INFO - Enviando email a mmaik1987@gmail.com...
+2025-10-07 16:54:12 - INFO - ✓ Email enviado exitosamente
+2025-10-07 16:54:12 - INFO - ======================================================================
+2025-10-07 16:54:12 - INFO - ✓ PROCESO COMPLETADO EXITOSAMENTE
+2025-10-07 16:54:12 - INFO - ======================================================================
+2025-10-07 16:54:12 - INFO - 
+2025-10-07 16:54:12 - INFO - IMPORTANTE:
+2025-10-07 16:54:12 - INFO -   • Este código es SOLO para el login web
+2025-10-07 16:54:12 - INFO -   • NO modifica el contenedor VeraCrypt
+2025-10-07 16:54:12 - INFO -   • El contenedor usa la clave fija de config.json
+2025-10-07 16:54:12 - INFO - 
+2025-10-07 16:54:45 - veracrypt_system - [INFO] - LOGIN_SUCCESS | IP: 127.0.0.1 | {"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+2025-10-07 16:55:04 - veracrypt_system - [INFO] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": true}
+2025-10-07 16:55:11 - veracrypt_system - [INFO] - DISMOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "dismount", "success": true}
+2025-10-07 17:16:40 - veracrypt_system - [INFO] - LOGOUT | IP: 127.0.0.1
+2025-10-07 17:16:52 - veracrypt_system - [INFO] - LOGIN_SUCCESS | IP: 127.0.0.1 | {"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+2025-10-07 17:17:37 - veracrypt_system - [ERROR] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": false, "error": "Contraseña incorrecta"}
+2025-10-07 17:18:44 - veracrypt_system - [INFO] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": true}
+2025-10-07 17:18:47 - veracrypt_system - [INFO] - DISMOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "dismount", "success": true}
+2025-10-07 17:58:30 - veracrypt_system - [INFO] - SERVER_STARTED | {"version": "2.0.0"}
+2025-10-07 17:58:44 - veracrypt_system - [INFO] - LOGIN_SUCCESS | IP: 127.0.0.1 | {"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+2025-10-07 17:59:00 - veracrypt_system - [INFO] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": true}
+2025-10-07 17:59:04 - veracrypt_system - [INFO] - DISMOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "dismount", "success": true}
+2025-10-07 18:12:26 - veracrypt_system - [INFO] - LOGOUT | IP: 127.0.0.1
+2025-10-07 18:13:11 - veracrypt_system - [INFO] - AUTO_MOUNT_SUCCESS | {"method": "auto_service"}
+2025-10-07 18:14:18 - veracrypt_system - [INFO] - AUTO_DISMOUNT_SUCCESS | {"method": "auto_service"}
+2025-10-07 18:18:27 - veracrypt_system - [INFO] - AUTO_MOUNT_SUCCESS | {"method": "auto_service"}
+2025-10-07 19:15:00 - INFO - ======================================================================
+2025-10-07 19:15:00 - INFO - GENERACIÓN DE CÓDIGO DE ACCESO DIARIO
+2025-10-07 19:15:00 - INFO - Sistema: Solo para login web (NO afecta contenedor)
+2025-10-07 19:15:00 - INFO - ======================================================================
+2025-10-07 19:15:00 - INFO - Generando nuevo código de acceso...
+2025-10-07 19:15:00 - INFO - ✓ Código generado (88 caracteres)
+2025-10-07 19:15:00 - INFO - ✓ Keyfile guardado: C:\SistemaSeguro\keys\key_20251007.txt
+2025-10-07 19:15:00 - INFO - Enviando código por email...
+2025-10-07 19:15:00 - INFO - Enviando email a mmaik1987@gmail.com...
+2025-10-07 19:15:04 - INFO - ✓ Email enviado exitosamente
+2025-10-07 19:15:04 - INFO - ======================================================================
+2025-10-07 19:15:04 - INFO - ✓ PROCESO COMPLETADO EXITOSAMENTE
+2025-10-07 19:15:04 - INFO - ======================================================================
+2025-10-07 19:15:04 - INFO - 
+2025-10-07 19:15:04 - INFO - IMPORTANTE:
+2025-10-07 19:15:04 - INFO -   • Este código es SOLO para el login web
+2025-10-07 19:15:04 - INFO -   • NO modifica el contenedor VeraCrypt
+2025-10-07 19:15:04 - INFO -   • El contenedor usa la clave fija de config.json
+2025-10-07 19:15:04 - INFO - 
+2025-10-07 19:18:01 - veracrypt_system - [INFO] - AUTO_DISMOUNT_SUCCESS | {"method": "auto_service"}
+2025-10-07 19:31:03 - veracrypt_system - [INFO] - SERVER_STARTED | {"version": "2.0.0"}
+2025-10-07 19:31:22 - veracrypt_system - [WARNING] - LOGIN_FAILED | IP: 127.0.0.1 | {"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36", "reason": "Invalid keyfile"}
+2025-10-07 19:31:59 - INFO - ======================================================================
+2025-10-07 19:31:59 - INFO - GENERACIÓN DE CÓDIGO DE ACCESO DIARIO
+2025-10-07 19:31:59 - INFO - Sistema: Solo para login web (NO afecta contenedor)
+2025-10-07 19:31:59 - INFO - ======================================================================
+2025-10-07 19:31:59 - INFO - Generando nuevo código de acceso...
+2025-10-07 19:31:59 - INFO - ✓ Código generado (88 caracteres)
+2025-10-07 19:31:59 - INFO - ✓ Keyfile guardado: C:\SistemaSeguro\keys\key_20251007.txt
+2025-10-07 19:31:59 - INFO - Enviando código por email...
+2025-10-07 19:31:59 - INFO - Enviando email a mmaik1987@gmail.com...
+2025-10-07 19:32:02 - INFO - ✓ Email enviado exitosamente
+2025-10-07 19:32:02 - INFO - ======================================================================
+2025-10-07 19:32:02 - INFO - ✓ PROCESO COMPLETADO EXITOSAMENTE
+2025-10-07 19:32:02 - INFO - ======================================================================
+2025-10-07 19:32:02 - INFO - 
+2025-10-07 19:32:02 - INFO - IMPORTANTE:
+2025-10-07 19:32:02 - INFO -   • Este código es SOLO para el login web
+2025-10-07 19:32:02 - INFO -   • NO modifica el contenedor VeraCrypt
+2025-10-07 19:32:02 - INFO -   • El contenedor usa la clave fija de config.json
+2025-10-07 19:32:02 - INFO - 
+2025-10-07 19:32:18 - veracrypt_system - [INFO] - LOGIN_SUCCESS | IP: 127.0.0.1 | {"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+2025-10-07 19:32:26 - veracrypt_system - [ERROR] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": false, "error": "Contraseña incorrecta"}
+2025-10-07 19:32:33 - veracrypt_system - [ERROR] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": false, "error": "Contraseña incorrecta"}
+2025-10-07 19:35:22 - veracrypt_system - [INFO] - SERVER_STARTED | {"version": "2.0.0"}
+2025-10-07 19:35:31 - veracrypt_system - [INFO] - LOGOUT | IP: 127.0.0.1
+2025-10-07 19:35:40 - veracrypt_system - [INFO] - LOGIN_SUCCESS | IP: 127.0.0.1 | {"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+2025-10-07 19:35:47 - veracrypt_system - [ERROR] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": false, "error": "Contraseña incorrecta"}
+2025-10-07 19:38:36 - veracrypt_system - [INFO] - SERVER_STARTED | {"version": "2.0.0"}
+2025-10-07 19:38:59 - veracrypt_system - [INFO] - LOGIN_SUCCESS | IP: 127.0.0.1 | {"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+2025-10-07 19:39:05 - veracrypt_system - [ERROR] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": false, "error": "Contraseña incorrecta"}
+2025-10-07 19:46:39 - veracrypt_system - [INFO] - SERVER_STARTED | {"version": "2.0.0"}
+2025-10-07 19:46:53 - veracrypt_system - [INFO] - LOGIN_SUCCESS | IP: 127.0.0.1 | {"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+2025-10-07 19:46:57 - veracrypt_system - [ERROR] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": false, "error": "Contraseña incorrecta"}
+2025-10-07 19:47:00 - veracrypt_system - [ERROR] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": false, "error": "Contraseña incorrecta"}
+2025-10-07 19:55:02 - veracrypt_system - [INFO] - SERVER_STARTED | {"version": "2.0.0"}
+2025-10-07 19:55:13 - veracrypt_system - [ERROR] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": false, "error": "Contraseña incorrecta"}
+2025-10-07 19:55:14 - veracrypt_system - [ERROR] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": false, "error": "Contraseña incorrecta"}
+2025-10-07 19:55:56 - veracrypt_system - [INFO] - LOGIN_SUCCESS | IP: 127.0.0.1 | {"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+2025-10-07 19:56:01 - veracrypt_system - [ERROR] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": false, "error": "Contraseña incorrecta"}
+2025-10-07 20:03:06 - veracrypt_system - [INFO] - SERVER_STARTED | {"version": "2.0.0"}
+2025-10-07 20:03:27 - veracrypt_system - [INFO] - LOGIN_SUCCESS | IP: 127.0.0.1 | {"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+2025-10-07 20:03:32 - veracrypt_system - [ERROR] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": false, "error": "Contraseña incorrecta"}
+2025-10-07 20:03:37 - veracrypt_system - [INFO] - LOGOUT | IP: 127.0.0.1
+2025-10-07 20:09:31 - veracrypt_system - [INFO] - SERVER_STARTED | {"version": "2.0.0"}
+2025-10-07 20:09:46 - veracrypt_system - [INFO] - LOGIN_SUCCESS | IP: 127.0.0.1 | {"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+2025-10-07 20:09:50 - veracrypt_system - [ERROR] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": false, "error": "Contraseña incorrecta"}
+2025-10-07 20:21:58 - veracrypt_system - [ERROR] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": false, "error": "Contraseña incorrecta"}
+2025-10-07 20:22:24 - veracrypt_system - [INFO] - SERVER_STARTED | {"version": "2.0.0"}
+2025-10-07 20:22:46 - veracrypt_system - [INFO] - LOGIN_SUCCESS | IP: 127.0.0.1 | {"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+2025-10-07 20:22:54 - veracrypt_system - [ERROR] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": false, "error": "Contraseña incorrecta"}
+2025-10-07 20:26:06 - veracrypt_system - [ERROR] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": false, "error": "Contraseña incorrecta"}
+2025-10-07 20:26:14 - veracrypt_system - [ERROR] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": false, "error": "Contraseña incorrecta"}
+2025-10-07 20:27:15 - veracrypt_system - [INFO] - SERVER_STARTED | {"version": "2.0.0"}
+2025-10-07 20:27:28 - veracrypt_system - [INFO] - SERVER_STARTED | {"version": "2.0.0"}
+2025-10-07 20:27:36 - veracrypt_system - [ERROR] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": false, "error": "Contraseña incorrecta"}
+2025-10-07 20:33:17 - veracrypt_system - [INFO] - SERVER_STARTED | {"version": "2.0.0"}
+2025-10-07 20:35:50 - veracrypt_system - [INFO] - SERVER_STARTED | {"version": "2.0.0"}
+2025-10-07 20:35:57 - veracrypt_system - [ERROR] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": false, "error": "Contraseña incorrecta"}
+2025-10-07 20:42:09 - veracrypt_system - [INFO] - SERVER_STARTED | {"version": "2.0.0"}
+2025-10-07 20:42:16 - veracrypt_system - [ERROR] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": false, "error": "Contraseña incorrecta"}
+2025-10-07 20:45:24 - veracrypt_system - [INFO] - LOGIN_SUCCESS | IP: 127.0.0.1 | {"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+2025-10-07 20:45:28 - veracrypt_system - [ERROR] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": false, "error": "Contraseña incorrecta"}
+2025-10-07 20:47:02 - veracrypt_system - [ERROR] - MOUNT_CONTAINER | IP: 127.0.0.1 | {"operation": "mount", "success": false, "error": "Contraseña incorrecta"}

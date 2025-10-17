@@ -1,0 +1,12 @@
+{
+  "timestamp": "2025-10-10T20:31:03.245238",
+  "event_type": "MOUNT_CONTAINER",
+  "severity": "ERROR",
+  "ip_address": "127.0.0.1",
+  "user": null,
+  "details": {
+    "operation": "mount",
+    "success": false,
+    "error": "El servicio web falló: Código: 2 | Error: C:\\Python313\\python.exe: can't open file 'C:\\\\WINDOWS\\\\system32\\\\auto_mount_web.py': [Errno 2] No such file or directory"
+  }
+}

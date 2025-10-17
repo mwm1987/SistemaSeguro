@@ -1,0 +1,111 @@
+[13:12:09] INFO - Iniciando proceso automatico MEJORADO...
+[13:12:09] INFO - === PASO 1: MONTANDO CONTENEDOR Y EJECUTANDO COMANDOS ===
+[13:12:09] INFO - Ejecutando montaje automatico...
+[13:12:09] ERROR - Error detectado: ERROR Error montando
+[13:12:09] ERROR - Error detectado: No se pudo obtener la contrasena
+[13:12:09] ERROR - Montaje automatico FALLIDO
+[13:12:09] INFO - Salida completa para diagnostico:
+[13:12:09] INFO - ======================================================================
+SERVICIO DE MONTAJE AUTOMATICO VERACRYPT
+======================================================================
+Este servicio monta/desmonta automaticamente sin interfaz web
+Las credenciales NUNCA se exponen
+SELECCION AUTOMATICA DE LETRAS DE UNIDAD
+COMANDOS AUTOMATICOS AL MONTAR: python auto_start_system.py automatic
+NOTIFICACION AUTOMATICA DE TERMINACION + STOP
+
+Comandos disponibles:
+  start  - Iniciar servicio continuo
+  mount  - Montar una vez + ejecutar comandos automaticos
+  dismount - Desmontar
+  status - Ver estado
+======================================================================
+Intentando montar contenedor + ejecutar comandos automaticos...
+2025-10-11 13:12:09,591 - security_manager - ERROR - Error descifrando datos: (3, 'CryptUnprotectData', 'El sistema no puede encontrar la ruta especificada.')
+2025-10-11 13:12:09,591 - security_manager - ERROR - Error descifrando clave 'fixed_password': (3, 'CryptUnprotectData', 'El sistema no puede encontrar la ruta especificada.')
+2025-10-11 13:12:09,593 - security_manager - ERROR - Error descifrando datos: (3, 'CryptUnprotectData', 'El sistema no puede encontrar la ruta especificada.')
+2025-10-11 13:12:09,593 - security_manager - ERROR - Error descifrando clave 'email_password': (3, 'CryptUnprotectData', 'El sistema no puede encontrar la ruta especificada.')
+2025-10-11 13:12:09,595 - AutoMountService - ERROR - No se pudo obtener la contrasena segura
+2025-10-11 13:12:09,595 - AutoMountService - ERROR - No se pudo generar comando de montaje
+ERROR Error montando contenedor o ejecutando comandos
+
+[13:12:09] ERROR - ERROR: Fallo en el proceso automatico
+[13:12:09] INFO - Intentando desmontar contenedor...
+[13:14:59] INFO - Iniciando proceso automatico MEJORADO...
+[13:14:59] INFO - === PASO 1: MONTANDO CONTENEDOR Y EJECUTANDO COMANDOS ===
+[13:14:59] INFO - Ejecutando montaje automatico...
+[13:15:01] ERROR - Error detectado: ERROR Error montando
+[13:15:01] ERROR - Error detectado: No se pudo obtener la contrasena
+[13:15:01] ERROR - Montaje automatico FALLIDO
+[13:15:01] INFO - Salida completa para diagnostico:
+[13:15:01] INFO - ======================================================================
+SERVICIO DE MONTAJE AUTOMATICO VERACRYPT
+======================================================================
+Este servicio monta/desmonta automaticamente sin interfaz web
+Las credenciales NUNCA se exponen
+SELECCION AUTOMATICA DE LETRAS DE UNIDAD
+COMANDOS AUTOMATICOS AL MONTAR: python auto_start_system.py automatic
+NOTIFICACION AUTOMATICA DE TERMINACION + STOP
+
+Comandos disponibles:
+  start  - Iniciar servicio continuo
+  mount  - Montar una vez + ejecutar comandos automaticos
+  dismount - Desmontar
+  status - Ver estado
+======================================================================
+Intentando montar contenedor + ejecutar comandos automaticos...
+2025-10-11 13:15:01,372 - security_manager - ERROR - Error descifrando datos: (3, 'CryptUnprotectData', 'El sistema no puede encontrar la ruta especificada.')
+2025-10-11 13:15:01,384 - security_manager - ERROR - Error descifrando clave 'fixed_password': (3, 'CryptUnprotectData', 'El sistema no puede encontrar la ruta especificada.')
+2025-10-11 13:15:01,385 - security_manager - ERROR - Error descifrando datos: (3, 'CryptUnprotectData', 'El sistema no puede encontrar la ruta especificada.')
+2025-10-11 13:15:01,386 - security_manager - ERROR - Error descifrando clave 'email_password': (3, 'CryptUnprotectData', 'El sistema no puede encontrar la ruta especificada.')
+2025-10-11 13:15:01,386 - AutoMountService - ERROR - No se pudo obtener la contrasena segura
+2025-10-11 13:15:01,386 - AutoMountService - ERROR - No se pudo generar comando de montaje
+ERROR Error montando contenedor o ejecutando comandos
+
+[13:15:01] ERROR - ERROR: Fallo en el proceso automatico
+[13:15:01] INFO - Intentando desmontar contenedor...
+[13:22:07] INFO - Iniciando proceso automatico MEJORADO...
+[13:22:07] INFO - === PASO 1: MONTANDO CONTENEDOR Y EJECUTANDO COMANDOS ===
+[13:22:07] INFO - Ejecutando montaje automatico...
+[13:22:50] INFO - Indicador de éxito encontrado: OK Proceso completo - contenedor desmontado
+[13:22:50] SUCCESS - Montaje automatico EXITOSO
+[13:22:50] INFO - Resumen del proceso:
+[13:22:50] INFO -   - Contenedor montado correctamente
+[13:22:50] INFO -   - Comandos automaticos ejecutados
+[13:22:50] INFO -   - Señal de terminacion detectada
+[13:22:50] INFO -   - Contenedor desmontado automaticamente
+[13:22:50] INFO -   - Proceso completado satisfactoriamente
+[13:22:50] SUCCESS - PROCESO COMPLETADO EXITOSAMENTE
+[13:22:50] INFO - El contenedor se montó, ejecutó los comandos y se desmontó automaticamente
+[13:22:52] WARNING - ADVERTENCIA: El contenedor sigue montado después del proceso
+[13:22:52] INFO - Ejecutando desmontaje manual...
+[14:14:06] INFO - Iniciando proceso automatico MEJORADO...
+[14:14:06] INFO - === PASO 1: MONTANDO CONTENEDOR Y EJECUTANDO COMANDOS ===
+[14:14:06] INFO - Ejecutando montaje automatico...
+[14:14:46] INFO - Indicador de éxito encontrado: OK Proceso completo - contenedor desmontado
+[14:14:46] SUCCESS - Montaje automatico EXITOSO
+[14:14:46] INFO - Resumen del proceso:
+[14:14:46] INFO -   - Contenedor montado correctamente
+[14:14:46] INFO -   - Comandos automaticos ejecutados
+[14:14:46] INFO -   - Señal de terminacion detectada
+[14:14:46] INFO -   - Contenedor desmontado automaticamente
+[14:14:46] INFO -   - Proceso completado satisfactoriamente
+[14:14:46] SUCCESS - PROCESO COMPLETADO EXITOSAMENTE
+[14:14:46] INFO - El contenedor se montó, ejecutó los comandos y se desmontó automaticamente
+[14:14:48] WARNING - ADVERTENCIA: El contenedor sigue montado después del proceso
+[14:14:48] INFO - Ejecutando desmontaje manual...
+[14:39:27] INFO - Iniciando proceso automatico MEJORADO...
+[14:39:27] INFO - === PASO 1: MONTANDO CONTENEDOR Y EJECUTANDO COMANDOS ===
+[14:39:27] INFO - Ejecutando montaje automatico...
+[14:40:11] INFO - Indicador de éxito encontrado: OK Proceso completo - contenedor desmontado
+[14:40:11] SUCCESS - Montaje automatico EXITOSO
+[14:40:11] INFO - Resumen del proceso:
+[14:40:11] INFO -   - Contenedor montado correctamente
+[14:40:11] INFO -   - Comandos automaticos ejecutados
+[14:40:11] INFO -   - Señal de terminacion detectada
+[14:40:11] INFO -   - Contenedor desmontado automaticamente
+[14:40:11] INFO -   - Proceso completado satisfactoriamente
+[14:40:11] SUCCESS - PROCESO COMPLETADO EXITOSAMENTE
+[14:40:11] INFO - El contenedor se montó, ejecutó los comandos y se desmontó automaticamente
+[14:40:13] WARNING - ADVERTENCIA: El contenedor sigue montado después del proceso
+[14:40:13] INFO - Ejecutando desmontaje manual...

@@ -1,0 +1,12 @@
+{
+  "timestamp": "2025-10-08T01:18:01.222363",
+  "event_type": "DISMOUNT_CONTAINER",
+  "severity": "ERROR",
+  "ip_address": "127.0.0.1",
+  "user": null,
+  "details": {
+    "operation": "dismount",
+    "success": false,
+    "error": "Error al desmontar (código 1)"
+  }
+}

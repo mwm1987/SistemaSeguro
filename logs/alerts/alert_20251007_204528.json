@@ -1,0 +1,12 @@
+{
+  "timestamp": "2025-10-07T20:45:28.485227",
+  "event_type": "MOUNT_CONTAINER",
+  "severity": "ERROR",
+  "ip_address": "127.0.0.1",
+  "user": null,
+  "details": {
+    "operation": "mount",
+    "success": false,
+    "error": "Contraseña incorrecta"
+  }
+}

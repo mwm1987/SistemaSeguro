@@ -1,0 +1,4 @@
+2025-10-04 20:49:28 - veracrypt_system - [INFO] - SERVER_STARTED | {"version": "2.0.0"}
+2025-10-04 21:01:27 - veracrypt_system - [INFO] - SERVER_STARTED | {"version": "2.0.0"}
+2025-10-04 21:02:21 - veracrypt_system - [INFO] - LOGIN_SUCCESS | IP: 127.0.0.1 | {"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+2025-10-04 22:02:39 - veracrypt_system - [WARNING] - SECURITY_ALERT | IP: 127.0.0.1 | {"reason": "Invalid or expired token"}
